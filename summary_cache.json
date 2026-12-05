@@ -1,840 +1,926 @@
 {
   "__carousel__": {
-    "date": "2026-11-27",
-    "next_index": 5,
+    "date": "2026-12-05",
+    "next_index": 8,
     "recent_keys": [
-      "vučikomplikuještudentomvládnutiemajiteľjemublízk",
-      "putinposilňujeruskénámorníctvonovéjadrovéponorky",
-      "predraženýpaušálčipredplatnémajúsvojvýznampsycho",
-      "poslednýsensaabuidedodražbymôžedostaťdruhúšancu",
-      "koniecstarlinkuajmodernýchtechnológiíruskájadrov",
-      "gadieizenkotmáosemdnínazostavenieizraelskejvlády",
-      "pofiaskuvoktagoneďalšíproblémnaváhejakubíksipred",
-      "nocnasobotuprinesiemrázsneženieajnebezpečnúpoľad",
-      "svetovýnewsfilterputinobmenilvládupremiérmáslabš",
-      "nemeckýparlamentschválilnarok2027rekordnýrozpoče",
-      "zdravotnépoisťovnebrzdiavyššiuvýkonnosťnemocnícč",
-      "4kamánovútvslužbubezviazanostivyskúšaťsadázadarm",
-      "zimaudrelaužajnavýchodekamiónyblokovalicestyhors",
-      "štyrochsynovmuužzabiliterazizraelzaútočilnaposle",
-      "ruskélodeotočilivstredozemnommoriukrajinskýútokn",
-      "benátkybodovalilentretíkrátvaktuálnejsezónenaďal",
-      "štátnyzbrojárskyholdingblokovalkontrolunkúšéfpre",
-      "sýkorkynepohrdnúmsomčimozgominéhovtákaprizimnomp"
+      "všadejetichotakčovámtovušiachpískazvukmôževznika",
+      "známatelevíziakončíbeznáhradyzadarmovysielalanec",
+      "slovácineprestaliinvestovaťanivneistomrokunonaku",
+      "čakajúnásťažkéčasyvaruješéfkami6ruskopodľanejstu",
+      "reakcienaznačujúžezápasprocházkavsbachowiczasine",
+      "čorobiťaksapodvamipreboríľadhasičivysvetľujúakos",
+      "kúpnasilapriemernejmzdynaslovenskustagnujenaúrov",
+      "peter69siužívaldôchodokpotomprišlašokujúcadiagnó",
+      "tínedžerkabezvodičákuzišlasautomdokanálatragickú",
+      "investíciedopoľskýchkomerčnýchrealítvzrástliovyš",
+      "usasapripravujúnahistorickúpopravuzastrelenímods",
+      "rýchlyvýpredajkryptomienpokračujebitcoinpadolnan",
+      "mssuverénnajazdazazlatomvpekinguamerickáplavkyňa",
+      "jaroslavnaďvarovalčlenovdemokratovpredmanipuláci",
+      "takmer80rokovpoodsúdenídostalamilosťtrumpomilost",
+      "rastúcevýdavkynaobranuposkytujúlenobmedzenýimpul",
+      "vyhosteniepropalestínskehoakademikavyvolalovofra",
+      "antikodhalilcenuextrémnerýchlehointernetukoľkovy"
     ]
   },
-  "https://sport.aktuality.sk/futbal/clanok/arsenal-manchester-city-raya-arteta-saka-spravy-2026112715590395541": {
-    "date": "2026-11-27",
+  "https://sport.aktuality.sk/futbal/clanok/ac-milano-moreira-costacurta-trapas-2026120323502204152": {
+    "date": "2026-12-04",
     "provider": "Gemini/gemini-3.5-flash-lite",
     "status": "ok",
-    "summary": "Brankár Arsenalu David Raya sa po zranení ramena vrátil do tréningového procesu. Tréner Mikel Arteta zatiaľ nerozhodol, či nastúpi v nedeľnom šlágri proti Manchestru City. S mužstvom opäť trénuje aj zranený krídelník Bukayo Saka."
+    "summary": "Mladý hráč AC Miláno Diego Moreira vyvolal vlnu počudovania, keď v priamom prenose priznal, že nepozná legendárneho obrancu Alessandra Costacurtu. Celá situácia však našla pozitívne rozuzlenie po ich osobnom stretnutí v tréningovom centre."
   },
-  "https://sport.aktuality.sk/futbal/clanok/benatky-bodovali-len-tretikrat-v-aktualnej-sezone-nadalej-sa-krcia-na-spodu-tabulky-2026112713171414962": {
-    "date": "2026-11-27",
+  "https://sport.aktuality.sk/futbal/clanok/futbal-nike-liga-dnes-vyhra-titul-sk-slovan-bratislava-alebo-dac-dunajska-streda-2026120222082126441": {
+    "date": "2026-12-03",
     "provider": "Gemini/gemini-3.5-flash-lite",
     "status": "ok",
-    "summary": "Futbalisti FC Benátky remizovali v 13. kole Serie A s Bolognou 0:0 a s tromi bodmi na konte sa krčia na predposlednej 19. pozícii tabuľki. Nováčikovi v úvode neuznali gól."
+    "summary": "DAC Dunajská Streda vedie Niké ligu s osem bodovým náskokom pred Slovanom. Podľa trénera Hrnčára riskovali výmenou trénera, no Robert Klauss posunul tím k lepšej forme než má Slovan. V hre o titul ostáva aj Žilina, kľúčový bude rastúci tlak na DAC."
   },
-  "https://sport.aktuality.sk/futbal/clanok/dac-dunajska-streda-rozhovor-nike-liga-titul-2026112707531987892": {
-    "date": "2026-11-27",
+  "https://sport.aktuality.sk/futbal/clanok/magicka-zvucka-liga-majstrov-znovu-na-tehelnom-poli-2026120413410737271": {
+    "date": "2026-12-04",
     "status": "skip"
   },
-  "https://sport.aktuality.sk/futbal/clanok/europska-liga-vysledky-dnes-plzen-znicila-benficu-2026112613222642888": {
-    "date": "2026-11-26",
+  "https://sport.aktuality.sk/futbal/clanok/manchester-united-zostup-financne-straty-premier-league-2026120316011284737": {
+    "date": "2026-12-03",
     "provider": "Gemini/gemini-3.5-flash-lite",
     "status": "ok",
-    "summary": "Futbalisti Viktorie Plzeň zvíťazili v 5. kole Európskej ligy nad Benficou Lisabon 4:0. Slovenský stredopoliar Patrik Hrošovský prispel k triumfu jedným gólom a jednou asistenciou."
+    "summary": "Manchester United figuruje po 13 zápasoch na 19. mieste tabuľki a štatistické modely mu pripisujú takmer 40-percentnú pravdepodobnosť zostupu. V prípade vypadnutia z Premier League hrozí klubu celková finančná strata od 360 do 420 miliónov eur. Najväčšie výpadky by zasiahli televízne práva, komerčné príjmy a partnerstwa."
   },
-  "https://sport.aktuality.sk/futbal/clanok/fk-fc-nova-polhora-a-tj-tatran-jasov-spoznali-pokuty-2026112715170864404": {
-    "date": "2026-11-27",
+  "https://sport.aktuality.sk/futbal/clanok/radja-nainggolan-ukonci-karieru-futbal-2026120317561442876": {
+    "date": "2026-12-03",
     "provider": "Gemini/gemini-3.5-flash-lite",
     "status": "ok",
-    "summary": "Kluby Nová Polhora a Jasov dostali pokuty za sfalšované lekárske potvrdenia mladých hráčov v 6. lige. Výsledky zápasov z jesene zostávajú v platnosti a tabuľka sa nemení."
+    "summary": "Bývalý belgický reprezentant Radja Nainggolan oznámil, že po skončení prebiehajúcej sezóny vo veku 38 rokov definitívne ukončí profesionálnu kariéru. Stredopoliar aktuálne pôsobiaci v druholigovom klube Patro Eisden uviedol, že ho tréningy po dvoch dekádach vyčerpávajú, hoci zápasy ho stále bavia."
   },
-  "https://sport.aktuality.sk/futbal/clanok/ken-fagerberg-zomrel-vo-veku-37-rokov-2026112607413656818": {
-    "date": "2026-11-26",
+  "https://sport.aktuality.sk/futbal/clanok/slovan-bratislava-trest-uefa-tehelne-pole-2026120311560826876": {
+    "date": "2026-12-03",
     "provider": "Gemini/gemini-3.5-flash-lite",
     "status": "ok",
-    "summary": "Vo veku 37 rokov zomrel bývalý švédsky futbalový útočník a mládežnícky reprezentant Ken Fagerberg. Niekdajšieho veľkého talenta našli bez známok života v jeho dome na Faerských ostrovoch."
+    "summary": "Disciplinárna komisia UEFA potrestala ŠK Slovan Bratislava pokutou celkovo 24 250 eur za rasizmus a hádzanie predmetov fanúšikmi v zápase s Realom Betis. Klub dostal aj podmienečné uzavretie časti štadióna na dva roky. Najbližší duel to neovplyvní."
   },
-  "https://sport.aktuality.sk/futbal/clanok/levante-doma-nedokazalo-zastavit-rozbehnuteho-novacika-zo-santanderu-2026112713214564209": {
-    "date": "2026-11-27",
+  "https://sport.aktuality.sk/futbal/clanok/tresty-za-zapas-nike-ligy-slovan-bratislava-fc-kosice-2026120409584069298": {
+    "date": "2026-12-04",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Disciplinárna komisia SFZ potrestala ŠK Slovan Bratislava a FC Košice pokutou 500 eur za vulgárne pokriky fanúšikov a použitie pyrotechniky počas vzájomného duelu 16. kola. Slovan navyše pyká za zlyhanie usporiadateľskej služby pri kontrole vstupov."
+  },
+  "https://sport.aktuality.sk/hokej/clanok/dalibor-dvorsky-st-louis-blues-montgomery-tribuna-2026120506433052414": {
+    "date": "2026-12-05",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Slovenský útočník Dalibor Dvorský vynechal zápas St. Louis proti Chicagu. Tréner Jim Montgomery označil jeho pobyt na tribúne za nutný výchovný proces a prechod na defenzívnejší štýl."
+  },
+  "https://sport.aktuality.sk/hokej/clanok/shl-pavol-regenda-gol-hv-71-skelleftea-2026120320321959368": {
+    "date": "2026-12-03",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Slovenský hokejista Peter Cehlárik prispel gólom k víťazstvu Växjö Lakers na ľade Rögle 3:1. Jeho krajan Pavol Regenda taktiež skóroval, no HV 71 prehralo so Skellefteou 2:3 po predĺžení. Juraj Slafkovský dosiahol jubilejný 200. bod v NHL."
+  },
+  "https://sport.aktuality.sk/hokej/clanok/tipos-shl-vysledky-dnes-2026120420155379199": {
+    "date": "2026-12-04",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Hokejisti Martina otočili zápas v Skalici a zvíťazili 4:3, keď v tretej tretine zmazali trojgólové manko. Na prvú priečku tabuľky Tipos SHL sa dotiahlo Humenné po výhre 6:3 nad TEBS."
+  },
+  "https://sport.aktuality.sk/hokej/clanok/tvrda-kritika-trenera-st-louis-blues-jim-montgomery-2026120307011576204": {
+    "date": "2026-12-03",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Hokejisti St. Louis podľahli v zámorskej NHL Pittsburghu 2:3 a zaznamenali druhú prehru v rade. Tréner Jim Montgomery skritizoval výkon tímu a zlé mentálne nastavenie. Slovák Dalibor Dvorský odohral vyše 11 minút a nebodoval."
+  },
+  "https://sport.aktuality.sk/mma/clanok/bol-tam-uder-pod-pas-manazer-martin-wodecki-takto-reagoval-na-vitazstvo-zaderu-nad-sivakom-2026120310561548822": {
+    "date": "2026-12-03",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Patrik Záděra na pražskom turnaji RFA 35 tesne zdolal Václava Siváka na body a ukončil jeho profesionálnu neporaziteľnosť. Manažér Martin Wodecki označil sporný moment zápasu za diskutabilný, no víťazstvo označil za zaslúžené."
+  },
+  "https://sport.aktuality.sk/mma/clanok/co-na-to-hejteri-matej-lpenaz-prezradil-ze-byvaly-sampion-oktagonuw-s-nim-odmietol-bojovat-2026120419525969463": {
+    "date": "2026-12-04",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Matěj Peňáz sa v sobotu 5. decembra vráti v Dortmunde na turnaji OKTAGON 99 do klietky proti Jonathanovi Figurovi. Reagoval tak na kritiku výberu súpera a odhalil, že bývalý šampión Kerim Engizek vzájomný duel odmietol. Český bojorník je zároveň pripravený nastúpiť aj proti Róbertovi Pukačovi."
+  },
+  "https://sport.aktuality.sk/mma/clanok/jiri-prochazka-prelomil-mlcanie-vysvetlil-co-stalo-za-neuspechom-a-naznacil-co-bude-dalej-2026120404495711947": {
+    "date": "2026-12-04",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Jiří Procházka utrpel na turnaji UFC Qatar druhú prehru v rade, keď ho Novozélanďan Navajo Stirling knokautoval dve sekundy pred koncom druhého kola. Bývalý šampión priznal, že príprava v Thajsku bola uponáhľaná. Ako najbližší cieľ načrtol návrat do zápasu vo svojej poloťažkej váhe."
+  },
+  "https://sport.aktuality.sk/mma/clanok/o-titulovy-zapas-prisiel-par-minut-pred-nastupom-ivan-buchinger-teraz-odpovedal-na-vyzvu-nemeckeho-bojovnika-2026120405183256861": {
+    "date": "2026-12-04",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Slovenský bojovník Ivan Buchinger prišiel o titulový zápas na turnaji OKTAGON 98 pre zranenie šampióna Mateusza Legierskeho počas rozcvičky. Po zrušení duelu prijal novú výzvu od Gökhana Aksua a vyhlásil, že by sa chcel v klietke predstaviť už v decembri."
+  },
+  "https://sport.aktuality.sk/mma/clanok/pirat-ma-tazke-srdce-na-oktagon-prezradil-co-zazil-ked-prisiel-naposledy-na-ich-turnaj-2026120320084828468": {
+    "date": "2026-12-03",
     "status": "skip"
   },
-  "https://sport.aktuality.sk/futbal/clanok/martin-trnovsky-zranenie-navrat-podbrezova-2026112720185096622": {
-    "date": "2026-11-27",
+  "https://sport.aktuality.sk/mma/clanok/reakcie-naznacuju-ze-zapas-prochazka-vs-b-achowicz-asi-neuvidime-jiri-teraz-prezradil-kedy-sa-chce-vratit-2026120507311769906": {
+    "date": "2026-12-05",
     "provider": "Gemini/gemini-3.5-flash-lite",
     "status": "ok",
-    "summary": "Brankár Martin Trnovský z Podbrezovej absentuje od konca augusta pre štvorcentimetrovú ruptúru šľachy stehenného svalu. Po letnom príchode zo Slovana odchytal iba štyri zápasy, no po takmer plnom tréningu sa do bránky vráti v prvom jarnom kole."
+    "summary": "Jiří Procházka odmietol výzvu poľského bojovníka Jana Błachowicza na vzájomný duel v poloťažkej váhe. Po nedávnej prehre so Stirlingom plánuje dlhšiu pauzu a do oktagonu sa chce vrátiť najskôr v lete budúceho roka, pričom termín prispôsobí aktuálnej forme a ponukám."
   },
-  "https://sport.aktuality.sk/futbal/clanok/matus-bero-sa-s-ferencvarosom-vezie-na-vitaznej-vlne-v-hre-bude-aj-dalsia-partia-slovakov-2026112512174628820": {
-    "date": "2026-11-26",
+  "https://sport.aktuality.sk/motosport/clanok/hamilton-novy-lider-ferrari-buducnost-leclerca-2026112811372330253": {
+    "date": "2026-12-03",
     "provider": "Gemini/gemini-3.5-flash-lite",
     "status": "ok",
-    "summary": "Pred 5. kolom Európskej ligy patrí Ferencváros so Slovákom Matúšom Berom medzi tri tímy bez straty bodu. Viktoria Plzeň dostala pokutu 30-tisíc eur za správanie fanúšikov v Lilleströme."
+    "summary": "Vplyv Lewisa Hamiltona vo Ferrari rastie a britský pilot sa stáva novým lídrom pri technickom vývoji monopostu. Táto situácia eskaluje napätie s Charlesom Leclercom, ktorého pozícia tímovej jednotky je vážne ohrozená."
   },
-  "https://sport.aktuality.sk/futbal/clanok/pariz-sa-mohol-dotiahnut-na-mestskeho-rivala-zabranil-mu-v-tom-brest-2026112713142997822": {
-    "date": "2026-11-27",
+  "https://sport.aktuality.sk/motosport/clanok/lewis-hamilton-ferrari-plat-klauzula-2026120308072872967": {
+    "date": "2026-12-03",
     "provider": "Gemini/gemini-3.5-flash-lite",
     "status": "ok",
-    "summary": "Francúzsky futbalový tréner Franck Haise skončil na lavičke Stade Rennes po sérii piatich zápasov bez víťazstva. Posledným impulzom pre jeho odvolanie bola štvrtková prehra v Európskej lige na pôde NEC Nijmegen 1:3."
+    "summary": "Lewis Hamilton príde vo Ferrari o časť platu pre zmluvu s klauzulou o sankciách za zlé výsledky. Namiesto takmer 80 miliónov eur zinkasuje v roku 2027 iba 60 miliónov eur."
   },
-  "https://sport.aktuality.sk/futbal/clanok/reis-bol-pri-golovej-prestrelke-bremy-nedokazali-zdolat-posledny-tim-tabulky-2026112713191229435": {
-    "date": "2026-11-27",
-    "status": "skip"
-  },
-  "https://sport.aktuality.sk/futbal/clanok/reprezentacia-slovensko-weiss-calzona-slavia-rozhovor-2026112715223188710": {
-    "date": "2026-11-27",
-    "status": "skip"
-  },
-  "https://sport.aktuality.sk/futbal/clanok/simeone-atletico-madrid-januarove-posily-elche-2026112715515385571": {
-    "date": "2026-11-27",
-    "status": "skip"
-  },
-  "https://sport.aktuality.sk/futbal/clanok/sparta-praha-novy-trener-ronny-deila-2026112721394692451": {
-    "date": "2026-11-27",
-    "status": "skip"
-  },
-  "https://sport.aktuality.sk/futbal/clanok/tresty-zo-zapasu-fc-dac-1904-dunajska-streda-kfc-komarno-2026112711370626220": {
-    "date": "2026-11-27",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Disciplinárna komisia SFZ udelila pokuty po vzájomnom regionálnom dueli Niké ligy. Dunajská Streda musí zaplatiť 600 eur a Komárno 500 eur za použitie pyrotechniky fanúšikmi."
-  },
-  "https://sport.aktuality.sk/futbal/clanok/v-brne-lietali-cervene-karty-domaci-artis-dokonale-vyuzil-presilovku-2026112713121246831": {
-    "date": "2026-11-27",
-    "status": "skip"
-  },
-  "https://sport.aktuality.sk/hokej/clanok/dukla-trencin-ryan-merkley-vyradenie-z-timu-khl-2026112616304392330": {
-    "date": "2026-11-26",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "HK Dukla Trenčín vyradila obrancu Ryana Merkleyho z A-tímu pre jeho snahu odísť do SKA Petrohrad. Klub čelil anonymným vyhrážkam a odmieta ustúpiť nátlaku bez riadnych rokovaní."
-  },
-  "https://sport.aktuality.sk/hokej/clanok/juraj-slafkovsky-montreal-canadiens-gorton-vyroky-2026112611485074818": {
-    "date": "2026-11-26",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Montreal Canadiens čelí kritike pre slabé presilovky a ťažký vstup Juraja Slafkovského do sezóny. Vedenie klubu na čele s Jeffom Gortonom mladého Slováka obhajuje a odmieta paniku. Podľa klubu je Slafkovský na seba sám príliš prísny a čoskoro sa vráti do svojej formy."
-  },
-  "https://sport.aktuality.sk/hokej/clanok/ms-v-hokeji-do-20-rokov-2027-nominacia-slovensko-2026112612175487748": {
-    "date": "2026-11-26",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Slovenská hokejová dvadsiatka odcestuje do Kanady na záverečnú prípravu pred MS s 28 hráčmi. Tréner Peter Frühauf musel vynechať zranených reprezentantov ročníka 2009 aj útočníka Alexa Mišiaka. Pred šampionátom zredukuje zoznam o troch hokejistov."
-  },
-  "https://sport.aktuality.sk/hokej/clanok/simon-nemec-calgary-flames-new-jersey-devils-nhl-2026112707502889979": {
-    "date": "2026-11-27",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Slovenský hokejista Šimon Nemec nastúpi v NHL za Calgary proti New Jersey. Dvadsaťdvaročný obranca vyťažený v piatich zápasoch za sebou bodoval."
-  },
-  "https://sport.aktuality.sk/hokej/clanok/slafkovskeho-trapenie-montreal-debakel-colorado-2026112606321715455": {
-    "date": "2026-11-26",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Montreal utrpel na ľade Colorada debakel 0:6 a pripísal si tretiu prehru v rade. Návrat Juraja Slafkovského do elitného útoku so Suzukim a Caufieldom nefungoval a trojica patrila k najhorším hráčom."
-  },
-  "https://sport.aktuality.sk/hokej/clanok/vysledky-hc-kosice-hc-presov-tipsport-liga-2026112712595185937": {
-    "date": "2026-11-27",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Hokejisti HC Košice zvíťazili v 23. kole Tipsport ligy nad HC Prešov 4:2. Hoci Prešovčania zásluhou dvojgólového Michala Feranca dvakrát vyrovnali, Košice strhli víťazstvo na svoju stranu v záverečnej tretine."
-  },
-  "https://sport.aktuality.sk/hokej/clanok/vysledky-vlci-zilina-dukla-trencin-tipsport-liga-2026112713020709903": {
-    "date": "2026-11-27",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Hokejisti Vlkov Žilina zvíťazili v 23. kole Tiposport ligy nad Duklou Trenčín 2:1. O tesnom triumfe domácich rozhodli góly Šimona Petráša a Bretta Ritchieho. Trenčiansky záverečný tlak a gól Filipa Krivošíka už na vyrovnanie nestačili."
-  },
-  "https://sport.aktuality.sk/hokej/clanok/vysledok-hk-nitra-slovan-bratislava-tipsport-liga-2026112713042761921": {
-    "date": "2026-11-27",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Hokejisti Slovana Bratislava zvíťazili v 23. kole Tipsport ligy na ľade Nitry 4:3 po predĺžení. Hrdinom duelu sa stal hosťujúci útočník Ryan Dmowski, ktorý zaznamenal hetrik a v 61. minúte rozhodol o zisku extra bodu pre svoj tím."
-  },
-  "https://sport.aktuality.sk/hokej/clanok/zdeno-chara-hokejova-sien-slavy-vyberova-komisia-2026112615563272120": {
-    "date": "2026-11-26",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Bývalý slovenský hokejový obranca Zdeno Chára sa stal členom osemnásťčlennej výberovej komisie Hokejovej siene slávy v Toronte. V komisii nahradil Igora Larionova, ktorému sa skončilo 15-ročné pôsobenie. Noví členovia komisie určujú každé leto nových laureátov."
-  },
-  "https://sport.aktuality.sk/mma/clanok/kleinov-sparingpartner-ma-novy-zapas-martin-horinek-nastupi-na-rovnakom-turnaji-ako-slovensky-bojovnik-ufc-2026112719171550475": {
-    "date": "2026-11-27",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Slovenský bojovník Martin Horínek nastúpi 19. decembra na turnaji NWL 02 v Düsseldorfe proti Hisirovi Ozdoevovi. V zápase vo voľnom štýle do 80 kilogramov sa predstaví na rovnakej karte ako Ľudovít Klein."
-  },
-  "https://sport.aktuality.sk/mma/clanok/navajo-stirling-posiela-jirimu-prochazkovi-dobre-mienenu-radu-toto-by-mal-urcite-zmenit-2026112709230669742": {
-    "date": "2026-11-27",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Neporazený bojovník UFC Navajo Stirling knokautoval Jiřího Procházku dve sekundy pred koncom druhého kola. Po tomto víťazstve sa posunul na tretiu priečku rebríčka poloťažkej divízie a vyzval Magomeda Ankalaeva. Stirling Procházkovi radí, aby zvoľnil svoju obrovskú intenzitu."
-  },
-  "https://sport.aktuality.sk/mma/clanok/po-fiasku-v-oktagone-dalsi-problem-na-vahe-jakubik-si-pred-pml-22-servitku-pred-usta-nedaval-2026112720005457412": {
-    "date": "2026-11-27",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Hafeni Nafuka opäť nesplnil váhový limit pred turnajom PML 22 v Trenčíne, keď ho prekročil o 300 gramov. Slovenský bojovník Marián Jakubík napriek neprofesionálnemu prístupu súpera zápas prijal. Duel sa uskutoční v sobotu 28. novembra na trenčianskom Zimnom štadióne."
-  },
-  "https://sport.aktuality.sk/mma/clanok/prehral-s-budayom-v-ufc-predstavil-sa-v-oktagone-navajo-stirling-vyzval-tazkotonaznika-na-suboj-po-jeho-kritike-2026112719224470539": {
-    "date": "2026-11-27",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Neporazený bojovník UFC Navajo Stirling vyzval vedenie organizácie na zápas s ťažkotonážnikom Joshom Hokitom. Reagoval tak na Hokitovu kritiku stavu poloťažkej divízie. Stirling má bilanciu 12-0 a Hokit nedávno utrpel prvú prehru kariéry."
-  },
-  "https://sport.aktuality.sk/mma/clanok/slovenska-stalica-oktagonu-ma-novy-zapas-v-liberci-ju-caka-cesko-slovenske-derby-2026112522260358175": {
-    "date": "2026-11-26",
-    "status": "skip"
-  },
-  "https://sport.aktuality.sk/mma/clanok/toto-bude-poriadna-mastenica-na-oktagon-100-pribudla-odveta-s-necakanou-dohodou-2026112622171513401": {
-    "date": "2026-11-26",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Organizácia OKTAGON potvrdila odvetu v poloťažkej váhe medzi Willom Fleurym a Danielom Škvorom. Zápas sa uskutoční 29. decembra 2026 v pražskej O2 aréne na jubilejnom turnaji OKTAGON 100. Írsky bojovník ponúkol českému súperovi gentlemanskú dohodu, že sa budú sústrediť na boj v postoji."
-  },
-  "https://sport.aktuality.sk/mma/clanok/vypol-prochazku-a-priblizil-sa-k-titulu-ufc-trener-teraz-stopol-zapas-o-ktorom-sa-zacalo-hovorit-2026112609273534364": {
-    "date": "2026-11-26",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Navajo Stirling knokautoval v Katare Jiřího Procházku v druhom kole a stal sa kandidátom na titul v poloťažkej váhe UFC. Hlavný tréner Eugene Bareman však vzájomný zápas so šampiónom a tímovým kolegom Carlosom Ulbergom vylúčil kvôli dlhoročnému priateľstvu a pravidlám gymu."
-  },
-  "https://sport.aktuality.sk/mma/clanok/znamy-trener-ktory-pripravoval-aj-mikea-tysona-vyjadril-vazne-obavy-k-tazkej-situacii-jiriho-prochazku-2026112719442840827": {
-    "date": "2026-11-27",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Uznávaný tréner Teddy Atlas vyjadril vážne obavy o ďalšiu kariéru Jiřího Procházku po jeho nedávnej prehre. Podľa neho je český bojovník kvôli svojmu neopatrnému štýlu a veľkému množstvu inkasovaných rán na konci svojich síl."
-  },
-  "https://sport.aktuality.sk/motosport/clanok/neumyselna-chyba-ich-vyjde-draho-williams-prekrocil-rozpoctovy-strop-a-fia-mu-udelila-trest-2026112611190575326": {
-    "date": "2026-11-26",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Tím Williams neúmyselne prekročil rozpočtový strop F1 o takmer 750-tisíc eur. FIA mu udelila finančnú pokutu a znížila čas na aerodynamický výskum o 1,5 percenta."
-  },
-  "https://sport.aktuality.sk/ostatne-sporty/clanok/hasim-rahman-navrat-box-54-rokov-2026112711501651390": {
-    "date": "2026-11-27",
-    "status": "skip"
-  },
-  "https://sport.aktuality.sk/ostatne-sporty/clanok/katharina-liensbergerova-a-petra-vlhova-spolocny-navrat-v-courcheveli-2026112607291016848": {
-    "date": "2026-11-26",
-    "status": "skip"
-  },
-  "https://sport.aktuality.sk/ostatne-sporty/clanok/ondrej-kacmar-st-novym-reprezentacnym-trenerom-2026112713253897537": {
-    "date": "2026-11-27",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Novým trénerom slovenskej reprezentácie v malom futbale sa stal Ondrej Kačmár st., ktorý podpísal zmluvu do decembra 2027. Na lavičke nahradil Rumuna Mariusa Mitua. Tím povedie na budúcich majstrovstvách sveta v Brne, jeho asistentom bude Rudolf Beliš."
-  },
-  "https://sport.aktuality.sk/ostatne-sporty/clanok/slavomir-lindvai-beh-na-24-hodin-thajsko-varany-plaz-dicapria-2026112622111080132": {
-    "date": "2026-11-27",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Slovenský ultrabežec Slavomír Lindvai obsadil na majstrovstvách Thajska v behu na 24 hodín celkové 7. miesto. V extrémnych horúčavách a vlhkosti prekonal 166 kilometrov. Na trati v Bangkoku stretával dvojmetrové varany a po dobehnutí absolvoval nútené lekárske vyšetrenie."
-  },
-  "https://sport.aktuality.sk/ostatne-sporty/clanok/slovensko-svajciarsko-basketbal-ohlasy-vidin-2026112620005943872": {
-    "date": "2026-11-26",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Slovenskí basketbalisti prehrali vo svojom druhom zápase predkvalifikácie ME 2029 so Švajčiarskom 84:95. Tréner Vidin a hráči označili za hlavnú príčinu slabú defenzívu a množstvo inkasovaných bodov z podkošového priestoru. Postup do hlavnej fázy sa presunul do teoretickej roviny."
-  },
-  "https://sport.aktuality.sk/ostatne-sporty/clanok/slovensko-svajciarsko-basketbal-predkvalifikacia-me-2029-2026112709171241478": {
-    "date": "2026-11-27",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Slovenskí basketbalisti prehrali doma so Švajčiarskom 84:95 a skomplikovali si postup do hlavnej kvalifikácie ME 2029. Tréner Oliver Vidin kritizoval obranu aj nízku minutáž hráčov v pohároch."
-  },
-  "https://sport.aktuality.sk/sport-extra/clanok/polska-hviezda-si-nechala-zmrazit-vajicka-zatial-nechce-byt-mamou-2026112616300699051": {
-    "date": "2026-11-27",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Poľská tenistka Magda Linetteová sa rozhodla podstúpiť zmrazenie vajíčok, aby mohla naďalej naplno pokračovať vo svojej športovej kariére. Rozhodnutie ovplyvnila aj nová finančná podpora od fondu WTA platná od roku 2025."
-  },
-  "https://touchit.sk/ktore-garmin-hodinky-si-kupit-na-konci-roka-2026/946083/": {
-    "date": "2026-11-27",
-    "status": "skip"
-  },
-  "https://touchit.sk/samsung-galaxy-watch-zdravotne-funkcie-2026/945460/": {
-    "date": "2026-11-26",
-    "status": "skip"
-  },
-  "https://touchit.sk/setri-miesto-no-plnu-chut-kavy-si-zachovava-objavte-caro-kavovaru-cafissimo-now/946026/": {
-    "date": "2026-11-27",
-    "status": "skip"
-  },
-  "https://touchit.sk/whatsapp-planovane-spravy-na-slovensku/946023/": {
-    "date": "2026-11-27",
-    "status": "skip"
-  },
-  "https://touchit.sk/whatsapp-pripravuje-prelomovu-novinku-ktoru-vyuzijete-v-zahranici-a-usetrite-nou-peniaze/945960/": {
-    "date": "2026-11-26",
-    "status": "skip"
-  },
-  "https://touchit.sk/xiaomi-elektromobily-pridu-do-europy-buduci-rok-vieme-kedy-a-kde-sa-tak-stane/946014/": {
-    "date": "2026-11-27",
-    "status": "skip"
-  },
-  "https://www.aktuality.sk/clanok/2Gtcenw/norskej-nizkonakladovej-leteckej-spolocnosti-norse-atlantic-prenajimatelia-vypovedali-zmluvy-na-prenajom-vsetkych-lietadiel/": {
-    "date": "2026-11-27",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Nórske aerolínie Norse Atlantic čelia bankrotu a prichádzajú o celú svoju flotilu po tom, čo im prenajímatelia vypovedali zmluvy na všetkých 12 lietadiel Boeing 787 Dreamliner. Dôvodom sú finančné problémy spôsobené drahým palivom a zrušením letov."
-  },
-  "https://www.aktuality.sk/clanok/2YuBb4j/paserak-oblepil-26-vzacnych-korytnaciek-lepiacou-paskou-a-ukryl-ich-v-batozine-zadrzali-ho-na-letisku-v-holandsku/": {
-    "date": "2026-11-27",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Holandskí colníci zaistili na amsterdamskom letisku 26 kriticky ohrozených korytnačiek druhu Kinosternon vogti. Pašerák ich mal oblepené páskou v batožine smerujúcej do Hongkongu. Hodnota jedného kusu na čiernom trhu dosahuje 30-tisíc dolárov, všetky zvieratá prežili."
-  },
-  "https://www.aktuality.sk/clanok/6OTxcrp/donald-trump-a-mark-rutte-po-stretnuti-na-floride-vyzvali-rusko-aby-nestupnovalo-vojnu-na-ukrajine/": {
-    "date": "2026-11-26",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Prezident USA Donald Trump a šéf NATO Mark Rutte vyzvali Rusko, aby nestupňovalo vojnu na Ukrajine. Na stretnutí v sídle Mar-a-Lago sa zhodli na nutnosti skorého mierového riešenia a bezpečnostných záruk pre Kyjev."
-  },
-  "https://www.aktuality.sk/clanok/6QbWBfH/rusky-vojensky-sud-nariadil-zatknutie-zastupcu-velitela-vzdusno-kozmickych-sil-generalplukovnika-jurija-grechova/": {
-    "date": "2026-11-26",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Ruský vojenský súd nariadil zatknutie zástupcu veliteľa vzdušno-kozmických síl Jurija Grechova. Šesťdesiatštyriročný generálplukovník čelí obvineniu z prijatia úplatku v mimoriadne vysokej výške. Grechov, na ktorého EÚ uvalila sankcie v roku 2022, vznesené obvinenia odmieta."
-  },
-  "https://www.aktuality.sk/clanok/6Rv1THM/donald-trump-podporil-irackeho-premiera-chce-zastavit-pasovanie-ropy-do-iranu/": {
-    "date": "2026-11-27",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Americký prezident Trump podporil irackého premiéra v boji proti pašovaniu ropy do Iránu a obchádzaniu sankcií. Bagdad nasadil ozbrojené sily v Kurdistane, čo vyvolalo odpor miestnych úradov. Iracký najvyšší súd označil vládne kroky za oprávnené."
-  },
-  "https://www.aktuality.sk/clanok/7I4ftgu/putin-predstavil-novu-jadrovu-ponorku-rusko-chce-do-roku-2030-rozsirit-flotilu-o-dalsich-pat/": {
-    "date": "2026-11-27",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Ruský prezident Vladimir Putin uviedol do služby novú jadrovú ponorku Perm triedy Jaseň-M. Moskva plánuje do roku 2030 rozšíriť svoju flotilu o ďalších päť takýchto plavididiel určených na globálne operácie."
-  },
-  "https://www.aktuality.sk/clanok/9FPGako/z-ruska-a-okupovanych-uzemi-sa-vratilo-dalsich-devat-ukrajinskych-deti-najmladsie-ma-osem-rokov/": {
-    "date": "2026-11-27",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Na Ukrajinu sa z Ruska a okupovaných území vrátilo ďalších deväť detí vrátane osemročného Artema. K ich návratu prispela aj americká prvá dáma Melania Trumpová. Od začiatku invázie bolo repatriovaných 2875 detí, pričom Kyjev eviduje cez 20-tisíc deportácií."
-  },
-  "https://www.aktuality.sk/clanok/9OF6D7S/z-londynskej-centraly-fitch-ratings-spat-do-popradu-nas-rodinny-biznis-stoji-na-prisnej-profesionalite/": {
-    "date": "2026-11-26",
-    "status": "skip"
-  },
-  "https://www.aktuality.sk/clanok/AoZSiI7/na-rovinu-s-beatou-jurik-zahranicni-slovaci-su-nastvani-a-vlade-to-spocitaju/": {
-    "date": "2026-11-26",
-    "status": "skip"
-  },
-  "https://www.aktuality.sk/clanok/Be75mRE/elektrina-zo-zasuvky-aj-vlastneho-generatora-icaur-v27-ponuka-dva-sposoby-doplnania-energie/": {
-    "date": "2026-11-26",
-    "status": "skip"
-  },
-  "https://www.aktuality.sk/clanok/C3sAbEw/koalicia-zrusila-volbu-postou-krajania-vracaju-uder-vymysleli-system-spolujazd-aj-preplacania-listkov/": {
-    "date": "2026-11-26",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Po zrušení voľby poštou spustilo združenie Srdcom doma projekt Partia pre Slovákov v zahraničí. Systém prepojí šoférov, voličov a darcov lístkov na osobné hlasovanie na zastupiteľstvách."
-  },
-  "https://www.aktuality.sk/clanok/DwlrK3X/koalicia-skrta-trest-za-nenalezitu-vyhodu-opozicia-varuje-ze-priestor-pre-korupciu-sa-nebezpecne-otvara/": {
-    "date": "2026-11-26",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Koaliční poslanci navrhujú vypustiť z Trestného zákona skutok prijatia a poskytnutia nenáležitej výhody. Zmena má podľa predkladateľov sprehľadniť legislatívu na základe odporúčaní OECD. Opozícia varuje, že tento krok nebezpečne otvorí priestor pre korupciu verejných činiteľov."
-  },
-  "https://www.aktuality.sk/clanok/EeDNH4w/rusko-odmietlo-spravy-nemeckych-medii-o-udajnych-planoch-vypustit-do-vesmiru-druzicu-sputnik-s-s-jadrovou-hlavicou/": {
-    "date": "2026-11-27",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Rusko odmietlo správy nemeckých médií o údajných plánoch vypustiť družicu s jadrovou hlavicou. Podľa Moskvy ide o absurdné špekulácie a jej vesmírne aktivity slúžia výlučne na mierové účely."
-  },
-  "https://www.aktuality.sk/clanok/EjTvtLx/slovensko-by-mohlo-obnovit-dodavky-nudzovej-elektriny-na-ukrajinu-vlada-chce-riesit-aj-letecke-palivo-ci-tazbu/": {
-    "date": "2026-11-26",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Slovenská vláda plánuje obnoviť dodávky núdzovej elektriny na Ukrajinu, ktoré zastavila začiatkom marca pre spory okolo ropovodu. Minister financií Kamenický má do konca marca navrhnúť zrušenie predošlého uznesenia a SEPS pripraví novú zmluvu pre Ukrenerho."
-  },
-  "https://www.aktuality.sk/clanok/FaOgIsJ/kralovske-odmeny-pre-statneho-manazera-a-strach-z-kontroly-co-taji-robert-kalinak/": {
-    "date": "2026-11-27",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Najvyšší kontrolný úrad nemohol uzavrieť audit v štátnom holdingu DMD Group, pretože vedenie marilo kontrolu a odmietalo vydať účtovné doklady. Šéf predstavenstva Miroslav Sim čelí podozreniam z konfliktu záujmov a neoprávnenej 18-násobnej odmeny."
-  },
-  "https://www.aktuality.sk/clanok/GKs1STX/kazda-piata-zena-pan-minister-pozovat-s-bannerom-je-dnes-trestuhodne-malo-nazor-moniky-podhorany-masarikovej/": {
-    "date": "2026-11-27",
-    "status": "skip"
-  },
-  "https://www.aktuality.sk/clanok/HDbSENt/vpad-ruskych-vojsk-mu-cez-noc-znicil-biznis-a-tak-ukrajinec-stavil-na-schatrany-bitunok-na-juhu-slovenska-a-dnes-valcuje-trh/": {
-    "date": "2026-11-26",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Ukrajinský podnikateľ Dmytro Borodavka preorientoval svoj biznis na Slovensko po tom, čo mu ruská agresia zablokovala tranzit do Ázie. V Horných Salibah kúpil schátraný bitúnok a založil firmu EU Poultry. Spoločnosť sa prepracovala na najväčšieho spracovateľa hydiny na Slovensku."
-  },
-  "https://www.aktuality.sk/clanok/ILbzht4/gadi-eizenkot-ma-osem-dni-na-zostavenie-izraelskej-vlady-netanjahuovu-stranu-obvinil-z-natahovania-rokovani/": {
-    "date": "2026-11-27",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Izraelský politik Gadi Eizenkot má osem dní na zostavenie novej vlády a nepožiada o predĺženie mandátu. Strana Likud podľa neho účelovo naťahuje rokovania. Eizenkot zatiaľ získal iba 36 mandátov, pričom na parlamentnú väčšinu potrebuje 61 kresiel."
-  },
-  "https://www.aktuality.sk/clanok/IQEx8qC/kostarika-nepovolila-vstup-do-krajiny-osobitnej-spravodajkyni-osn-pre-ludske-prava-na-palestinskych-uzemiach/": {
-    "date": "2026-11-27",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Kostarické imigračné úrady odopreli vstup osobitnej spravodajkyni OSN Francesce Albaneseovej pre údajné prepojenie na terorizmus. Talianska odborníčka mala v San José prevziať čestný titul. Izrael rozhodnutie privítal, zatiaľ čo univerzita žiada vysvetlenie."
-  },
-  "https://www.aktuality.sk/clanok/IWryOud/pri-spanielskom-ostrove-ibiza-sa-potopila-lod-prevazajuca-12-miliona-litrov-nafty-jeden-clen-posadky-zahynul-a-sest-sa-zranilo/": {
-    "date": "2026-11-26",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Pri španielskom ostrove Ibiza sa potopila loď Med Emre s 1,2 milióna litrov nafty, pričom zahynul jeden človek a šiesti utrpeli zranenia. Úrady aktivovali núdzový plán a nasadili špecializované plavidlo s vrtuľníkmi pre obavy zo znečistenia vzácneho morského ekosystému."
-  },
-  "https://www.aktuality.sk/clanok/JvOkn2K/pocet-pripadov-eboly-v-konzskej-demokratickej-republike-presiahol-12-tisic-nakaze-podlahlo-uz-5904-ludi/": {
-    "date": "2026-11-26",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "V Konžskej demokratickej republike presiahol počet prípadov eboly 12-tisíc a nákaze podľahlo 5904 ľudí. Ide o druhú najväčšiu epidémiu v histórii, pričom vzácny kmeň nemá schválenú vakcínu. Len 15 percent nových infekcií pochádza zo známych kontaktov a počet obetí môže byť podhodnotený."
-  },
-  "https://www.aktuality.sk/clanok/NAoOVKQ/pride-slovensko-o-europske-peniaze-fico-moze-podporit-novu-dan-ale-brusel-je-rozhadany/": {
-    "date": "2026-11-26",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Lídri EÚ na samite v Bruseli rokovali o dlhodobom rozpočte na roky 2028 až 2034 a o 45-miliardovej pôžičke Ukrajine. Bohaté štáty požadujú výrazné škrty výdavkov, zatiaľ čo Slovensko či Poľsko odmietajú stratu peňazí z európskych fondov."
-  },
-  "https://www.aktuality.sk/clanok/NXvy3a3/nemocnice-v-zdruzeni-ans-ziskaju-buduci-rok-vyssi-rozpocet-dohodli-sa-na-120-milionoch-eur/": {
-    "date": "2026-11-26",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Nemocnice združené v ANS získajú budúci rok rozpočet 120 miliónov eur, čo predstavuje výrazné navýšenie oproti pôvodnému návrhu 75 miliónov. Finančné prostriedky sa rozdelią do oblastí DRG, non-DRG a špecializovanej ambulantnej starostlivosti. Riadiaci výbor zároveň schválil základnú sadzbu DRG na rok 2027 vo výške 3739 eur."
-  },
-  "https://www.aktuality.sk/clanok/NZPwKw6/trh-na-spravu-o-ostrelovani-rafinerie-v-saudskej-arabii-reagoval-rastom-cien-ropy/": {
-    "date": "2026-11-26",
+  "https://sport.aktuality.sk/ostatne-sporty/clanok/australsky-cyklista-bude-do-konca-roka-chodit-o-barlach-vodic-z-miesta-nehody-usiel-2026120313002972316": {
+    "date": "2026-12-03",
     "provider": "Gemini/gemini-3.5-flash-lite",
     "status": "ok",
-    "summary": "Ceny ropy Brent a WTI vo štvrtok ráno vzrástli po útoku jemenských povstalcov húsíov na najväčšiu saudskoarabskú rafinériu Ras Tanura. Severomorská zmes Brent stúpla na 94,90 USD za barel a americká ľahká ropa WTI dosiahла 84,08 USD za barel."
+    "summary": "Austrálsky cyklista Ben O'Connor utrpel zlomeninu priehlavku po tom, čo ho počas tréningu v Andorre zrazilo auto. Vodič z miesta nehody ušiel a pretekár bude do konca roka chodiť o barlách."
   },
-  "https://www.aktuality.sk/clanok/OIb9qLP/krym-sa-nahle-ponoril-do-uplnej-tmy-k-nedostatku-benzinu-a-vody-sa-teraz-pridal-aj-12-hodinovy-blackout/": {
-    "date": "2026-11-26",
+  "https://sport.aktuality.sk/ostatne-sporty/clanok/kapustikova-skoky-na-lyziach-wisla-hs134-2026120415323384278": {
+    "date": "2026-12-04",
     "provider": "Gemini/gemini-3.5-flash-lite",
     "status": "ok",
-    "summary": "Krymský polostrov a Sevastopol vo štvrtok postihol rozsiahly výpadok dodávok elektriny. Porucha na zariadeniach mimo regiónu spôsobila celkový blackout. Miestni energetici začali s obnovou siete a pripájaním dôležitých objektov."
-  },
-  "https://www.aktuality.sk/clanok/QGjD1eV/sest-krajin-vyzyva-brusel-aby-investoval-do-vojenskych-palivovodov-a-skladov/": {
-    "date": "2026-11-26",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Slovensko a ďalších päť štátov žiadajú Brusel, aby z dlhodobého rozpočtu EÚ financoval vojenské palivovody a sklady. Varujú, že zraniteľnosť dodávok energie vážne ohrozuje obranu a pripravenosť celej Európy. Rozšírenie systému potrubí na východné krídlo má posilniť spoluprácu s NATO."
-  },
-  "https://www.aktuality.sk/clanok/RCk0kWP/matovic-v-pozicii-krala-koalicia-ps-a-demokratov-vystrelila-no-bez-neho-to-nepojde/": {
-    "date": "2026-11-27",
-    "status": "skip"
-  },
-  "https://www.aktuality.sk/clanok/RGAKQZc/vyrazne-zmeny-cien-pohonnych-latok-benzin-aj-nafta-citelne-zlacneli-pocas-47-tyzdna/": {
-    "date": "2026-11-27",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Ceny pohonných látok na Slovensku v 47. týždni výrazne klesli nad rámec bežných výkyvov. Benzín zlacnel o päť centov na najnižšiu úroveň od marca 2026, liter stojí 1,571 eura. Nafta klesla o takmer štyri centy na 1,854 eura za liter, čo je najmenej za 14 týždňov."
-  },
-  "https://www.aktuality.sk/clanok/SGVgpXk/robert-fico-uz-nie-je-lider-stal-sa-otrokom-extremististov-tvrdi-peter-weiss/": {
-    "date": "2026-11-26",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Bývalý veľvyslanec Peter Weiss v rozhovore varuje, že premiér Robert Fico svojou politikou izoluje Slovensko od strategických spojencov a bezpečnostne ho ohrozuje. Stretnutie veľmocí v Číne podľa neho ukázalo silnej úcu pozíciu Pekingu a závislosť Ruska, pričom Fico zlyháva."
-  },
-  "https://www.aktuality.sk/clanok/Sg6wels/nakupovat-v-gelnici-sa-oplati/": {
-    "date": "2026-11-27",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Reťazec Lidl otvoril vo štvrtok 26. novembra svoju 189. predajňu na Slovensku, ktorá sa nachádza na Hnileckej ulici v Gelnici. Nová prevádzka s rozlohou 1220 metrov štvorcových zamestnáva 27 ľudí. Zákazníkom ponúka ekologické LED osvetlenie, elektronické cenovky či šesť samoobslužných pokladníc."
-  },
-  "https://www.aktuality.sk/clanok/TyCzoeA/izrael-sa-pokusil-zabit-posledneho-zijuceho-syna-vodcu-hamasu-utok-prezil/": {
-    "date": "2026-11-27",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Izraelská armáda zaútočila vzdušným úderom v Pásme Gazy na bytový dom, kde sa nachádzal Izz ad-Dín Hajja, posledný žijúci syn vodcu Hamasu Chalíla Hajju. Cieľ atentátu prežil, zranenia utrpelo šesť ľudí vrátane nevesty lídra. Izrael tak pokračuje v tlaku na rodinu, hoci štyroch synov už skôr zabil."
-  },
-  "https://www.aktuality.sk/clanok/VXpLUxc/izraelsky-minister-obrany-hrozi-masovym-vysidlenim-miliona-palestincanov-z-gazy/": {
-    "date": "2026-11-26",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Izraelský minister obrany Jisrael Kac pohrozil vysídlením milióna Palestínčanov na juh Gazy, ak sa Hamas neodzbrojí podľa plánu Donalda Trumpa. Pri nočných útokoch zahynulo deväť ľudí vrátane námestníka ministra školstva. Izrael varuje pred vojenskou operáciou a úplnou evakuáciou."
-  },
-  "https://www.aktuality.sk/clanok/VrZ3pu9/noc-na-sobotu-prinesie-mraz-snezenie-aj-nebezpecnu-poladovicu/": {
-    "date": "2026-11-27",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Noc na sobotu prinesie oblačné až zamračené počasie so slabým snežením, dažďom a tvorbou poľadovice. Nočné teploty klesnú na 1 až minus 4, v údoliach ojedinele na minus 6 stupňov."
-  },
-  "https://www.aktuality.sk/clanok/W50UhHx/lekari-varuju-pred-zastavenim-operacii-v-trnave-po-vycerpani-limitu-poistovne/": {
-    "date": "2026-11-27",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Trnavská nemocnica odoperovala o 60 percent viac, než jej povolila VšZP, za čo nedostala zaplatené. Podľa LOZ zdravotné poisťovne limitmi pre preplácanie výkonov umelo predlžujú čakacie lehoty pacientov. Združenie žiada rezort zdravotníctva o preverenie úhrad a nastavenie financovania."
-  },
-  "https://www.aktuality.sk/clanok/XZUb3oT/skryta-penalta-pre-matky-v-praci-sociologicka-strofova-vysvetluje-preco-zeny-aj-po-rokoch-tahaju-za-kratsi-koniec/": {
-    "date": "2026-11-26",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Slovenské matky čelia na trhu práce skrytej penaltzie napriek legislatívnej rovnosti. Zamestnávatelia ich materstvo často vnímajú ako prekážku pri výbere a uprednostňujú mužov."
-  },
-  "https://www.aktuality.sk/clanok/aQ9Zudo/slovenske-ministerstva-dostanu-nove-ulohy-na-posilnenie-spoluprace-s-ukrajinou/": {
-    "date": "2026-11-26",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Slovenské ministerstvá dostanú nový balík úloh zameraný na posilnenie spolupráce s Ukrajinou v oblasti energetiky, dopravy či vzdelávania. Rezorty majú preveriť núdzové dodávky elektriny, financovanie diaľnice D1 či obchodné fórum."
-  },
-  "https://www.aktuality.sk/clanok/bqsX51x/armensko-chce-do-eu-moskva-vsak-ziada-rozhodnutie-kremel-pritvrdil-pred-rokovanim/": {
-    "date": "2026-11-27",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Kremeľ vyzval Arménsko, aby si vybralo medzi snahou vstúpiť do EÚ a členstvom v Ruskom vedenej EAEÚ. Hovorca Peskov označil tieto smery za nezlučiteľné pred nadchádzajúcim rokovaním Putina s Pašinjanom. Jerevan plánuje požiadať o členstvo v Únii do roku 2028 a znižuje svoju závislosť od Moskvy."
-  },
-  "https://www.aktuality.sk/clanok/cO0pBk3/ruske-sabotazne-aktivity-v-europe-stupli-za-uplynuly-rok-o-16-percent-moskva-coraz-castejsie-nasadzuje-skusenejsich-agentov/": {
-    "date": "2026-11-27",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Ruské sabotážne aktivity v Európe stúpli za rok o šestnásť percent, pričom Moskva čoraz častejšie nasadzuje skúsenejších agentov na útoky s výbušninami. Hlavnými terčmi kritickej infraštruktúry zostávajú Nemecko a Poľsko ako kľúčové tranzitné krajiny pomoci pre Ukrajinu."
-  },
-  "https://www.aktuality.sk/clanok/eY8kt4x/iran-zatkol-novinara-ktory-upozornil-na-planovane-popravy-demonstrantov-predtym-ho-mucili/": {
-    "date": "2026-11-27",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Iránske úrady zatkli novinára Mehdiho Mahmúdijána za zverejnenie informácií o plánovanej poprave dvoch demonštrantov. Po zadržaní čelí brutálnemu mučeniu, pričom jeho práca prispela k dočasnému odloženiu výkonu trestu smrti."
-  },
-  "https://www.aktuality.sk/clanok/g2T6tbe/v-tatrach-plati-lavinove-nebezpecenstvo-sneh-je-nestabilny-najma-po-prudkych-vetroch/": {
-    "date": "2026-11-26",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Vo Vysokých, Západných a Nízkych Tatrách platí vo štvrtok druhý stupeň lavínového nebezpečenstva. Hlavným problémom je vetrom previaty sneh a trvalo slabé vrstvy v snehovej pokrývke. Uvoľnenie lavín je možné najmä pri väčšom dodatočnom zaťažení na strmých svahoch."
-  },
-  "https://www.aktuality.sk/clanok/h7PoxGJ/cla-z-usa-hrozia-svetovej-ekonomike-cina-varuje-pred-vaznymi-rizikami-a-slubuje-tvrdu-odpoved/": {
-    "date": "2026-11-26",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Spojené štáty plánujú nové clá až na 14 partnerov vrátane Číny a EÚ pre nadmernú kapacitu. Čínske výrobky majú zaťažiť 20-percentnou sadzbou a EÚ maximálne 15 percentami. Peking varuje pred rizikami pre globálny rast a sľubuje tvrdú odvetu."
-  },
-  "https://www.aktuality.sk/clanok/hcduMEZ/nakupujete-oblecenie-v-tescu-zistovali-sme-aky-osud-caka-oblubenu-znacku-fandf/": {
-    "date": "2026-11-27",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Budúcnosť módnej značky F&F na Slovensku po predaji Tesca holandskej skupine Ahold Delhaize je neistá. Zatiaľ čo zamestnanci tvrdia, že značka ostane, budúci majiteľ vyčkáva na schválenie obchodu. Transakcia podlieha regulačným úradom a uzavretie sa očakáva v roku 2027."
-  },
-  "https://www.aktuality.sk/clanok/i8PWHa8/federalny-sud-v-usa-zastavil-predcasnu-kontrolu-vysielacich-licencii-stanice-abc/": {
-    "date": "2026-11-26",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Federálny súd v USA nariadil pozastaviť predčasnú revíziu licencie stanice ABC, ktorú inicioval spojenec Donalda Trumpa Brendan Carr. Sudkyňa označila krok za možnú protiústavnú odvetu za kritické spravodajstvo, ktorá už viedla k redakčným zásahom v televízii."
-  },
-  "https://www.aktuality.sk/clanok/iJ0U9Ia/bulharsko-sa-zapoji-do-45-miliardovej-pozicky-eu-pre-ukrajinu-podpori-vsak-iba-jej-nevojensku-cast/": {
-    "date": "2026-11-26",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Bulharsko sa zapojí do 45-miliardovej pôžičky EÚ pre Ukrajinu, no podporí iba jej nevojenskú časť vo výške 20 mili árd eur. Premiér Radev vyhlásil, že peniaze nepôjdu na zbrane. Slovensko naďalej odmieta do tejto finančnej pomoci vstúpiť."
-  },
-  "https://www.aktuality.sk/clanok/jWP526O/americky-prezident-apeluje-na-putina-aby-zastavil-vsetky-vojenske-operacie-proti-europe/": {
-    "date": "2026-11-26",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Americký prezident Donald Trump vyzval ruského prezidenta Vladimira Putina na zastavenie všetkých vojenských operácií proti Európe. Žiadosť predniesol na stretnutí v Číne a verí, že môže otvoriť cestu k mierovej dohode na Ukrajine. Vyhlásenie prišlo po incidentoch s ruskými strelami v Poľsku."
-  },
-  "https://www.aktuality.sk/clanok/kIjKKl3/opozicny-lider-gonzalez-urrutia-sa-chce-vratit-z-exilu-naspat-do-venezuely/": {
-    "date": "2026-11-26",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Venezuelský opozičný líder Edmundo González Urrutia oznámil návrat z exilu v Španielsku do vlasti, kde sa chce zúčastniť na decembrovej púti. Po zosadení prezidenta Madura a americkej intervencii krajinu dočasne spravuje Delcy Rodríguezová a USA kontrolujú aj príjmy z ropy."
-  },
-  "https://www.aktuality.sk/clanok/l4sRgMn/europska-rada-diskutuje-v-bruseli-o-rozpocte-a-financnej-pomoci-ukrajine-bez-konecnych-zaverov/": {
-    "date": "2026-11-26",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Lídri EÚ rokujú v Bruseli o budúcom sedemročnom rozpočte a pomoci Ukrajine. Nový návrh VFR je o 200 miliárd eur štíhlejší, pre Slovensko však prináša najvýhodnejšie podmienky. Slovensko, Česko, Maďarsko a Bulharsko sa však zatiaľ odmietajú podieľať na dodatočnej úverovej pôžičke pre Ukrajinu, čo vyvoláva nezhody medzi členskými štátmi."
-  },
-  "https://www.aktuality.sk/clanok/mjgPbMi/pri-nocnych-izraelskych-utokoch-v-pasme-gazy-zahynulo-najmenej-devat-palestincanov-vratane-namestnika-ministra-skolstva/": {
-    "date": "2026-11-26",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Pri no čných izraelských útokoch v Pásme Gazy zahynulo najmenej deväť Palestínčanov vrátane námestníka ministra školstva Chálida abú Nadu. Izraelská armáda ho označila za správcu financií Hamasu. Údery zasiahli bytový dom v Dajr al-Balah, mesto Gaza a viaceré utečenecké tábory."
-  },
-  "https://www.aktuality.sk/clanok/neOBkvs/muz-ktory-sa-podpalil-vo-varsave-je-22-rocny-ukrajinsky-student-protestoval-proti-nerovnemu-zaobchadzaniu-s-ukrajincami/": {
-    "date": "2026-11-26",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Dvadsaťdvaročný ukrajinský študent sa v utorok vo Varšave polial horľavinou a podpálil pred ministerstvom kultúry. Týmto činom protestoval proti nerovnému zaobchádzaniu s Ukrajincami v Poľsku. S vážnymi popáleninami tváre a hornej časti tela skončil na jednotke intenzívnej starostlivosti."
-  },
-  "https://www.aktuality.sk/clanok/oBBpGdy/sud-v-srbsku-poslal-do-30-dnovej-vazby-majitela-a-sefredaktora-niekdajsieho-provladneho-media-informer-dragana-j-vucicevica/": {
-    "date": "2026-11-27",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Srbský súd poslal na 30 dní do väzby Dragana J. Vučičeviča, majiteľa a šéfredaktora provládneho média Informer. Prokuratúra ho podozrieva z marenia spravodlivosti a šírenia paniky. Hrozí riziko, že na slobode bude pokračovať v trestnej činnosti."
-  },
-  "https://www.aktuality.sk/clanok/oldH59I/mimoriadny-samit-eu-v-bruseli-skoncil-bez-dohody-lidri-sa-nezhodli-na-rozpocte-ani-na-pozicke-pre-ukrajinu/": {
-    "date": "2026-11-27",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Mimoriadny samit EÚ v Bruseli skončil bez dohody o dlhodobom rozpočte na roky 2028 až 2034 a pôžičke pre Ukrajinu. Lídri sa nezhodli na výdavkoch ani na nových prioritách. Rokovania presunuli na decembrový samit."
-  },
-  "https://www.aktuality.sk/clanok/pYSHrKx/ukrajinsky-utok-v-libyi-vystrasil-rusov-konvoj-vojenskych-lodi-zmenil-kurz-a-vracia-sa-spat/": {
-    "date": "2026-11-27",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Najmenej dva konvoje ruských lodí zmenili kurz v Stredozemnom mori a vrátili sa späť po tom, čo ukrajinské drony 22. novembra potopili ruskú korvetu v líbyjskom prístave Benghází. Moskva tak chráni svoje kapacity po útoku, ktorý ukazuje zraniteľnosť jej síl ďaleko od frontu."
-  },
-  "https://www.aktuality.sk/clanok/pdI2LNo/ma-vyse-sto-rokov-do-dochodku-sa-nechysta-slovensky-mlyn-stale-melie/": {
-    "date": "2026-11-26",
-    "status": "skip"
-  },
-  "https://www.aktuality.sk/clanok/pjx0gI7/demokrati-ziadaju-sud-o-zrusenie-suhlasu-so-spalovnou-slovnaftu-podali-zalobu/": {
-    "date": "2026-11-26",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Mimoparlamentná strana Demokrati podala žalobu na bratislavský správny súd proti súhlasu ministerstva životného prostredia s novou spaľovňou Slovnaftu. Rozhodnutie vtedajšieho ministra označili za nezákonné a namietajú jeho nepreskúmateľnosť. Žalobu podala aj strana Právo na pravdu."
-  },
-  "https://www.aktuality.sk/clanok/pxMS4qj/vlak-ju-vliekol-stovky-metrov-po-kolajniciach-mlada-zena-v-nemocnici-zomrela/": {
-    "date": "2026-11-27",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Mladá žena podľahla v miškovskej nemocnici ťažkým zraneniam po tom, čo ju 24. novembra na stanici v Mezőkövesde vliekla súprava medzinárodného vlaku niekoľko stoviek metrov po koľajniciach. K tragédii došlo pri vystupovaní, keď sa jej v dverách posledného vozňa zachytil batoh a ruka. Prípad vyšetruje maďarská polícia ako ohrozenie železničnej dopravy."
-  },
-  "https://www.aktuality.sk/clanok/qMjQq79/pat-na-novom-zelande-po-najtesnejsich-volbach-rokov-pravica-ani-lavica-neziskali-potrebnu-vacsinu/": {
-    "date": "2026-11-27",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Pravicová koalícia premiéra Luxona stratila po sčítaní všetkých hlasov väčšinu v novozélandskom parlamente. Väčšinu nezískal ani ľavicový blok, preto o novej vláde rozhodnú zdĺhavé rokovania s centristickou stranou Opportunity."
-  },
-  "https://www.aktuality.sk/clanok/rDLTqgA/polnohospodari-ziskaju-lacnejsie-zavlahy-stat-prispeje-22-miliona-eur-rocne-z-vlastneho-rozpoctu/": {
-    "date": "2026-11-26",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Štátny podnik Hydromeliorácie zníži poľnohospodárom nájom za závlahy z takmer 43 eur späť na tri eurá za hektár. Rozdiel 2,2 milióna eur ročne pokryje ministerstvo pôdohospodárstva z vlastného rozpočtu. Ušetrené prostriedky musia štát aj farmári investovať do obnovy infraštruktúry."
-  },
-  "https://www.aktuality.sk/clanok/uKzw9VB/v-madarsku-nadobudol-ucinnost-zakon-o-preverovani-majetku-politikov-danovy-urad-spusti-prve-kontroly-do-30-dni/": {
-    "date": "2026-11-26",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "V Maďarsku nadobudol účinnosť zákon o preverovaní pôvodu majetku politikov a ich rodinných príslušníkov. Daňový úrad spustí prvé individuálne kontroly do tridsiatich dní. Legislatíva má preveriť, či nárast majetku verejných činiteľov zodpovedá ich zdaneným príjmom."
-  },
-  "https://www.aktuality.sk/clanok/vKA0kK0/vo-veku-65-rokov-zomrel-povodny-gitarista-britskej-popovej-skupiny-duran-duran-andy-taylor/": {
-    "date": "2026-11-26",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Vo veku 65 rokov zomrel Andy Taylor, pôvodný gitarista a spoluzakladateľ britskej popovej skupiny Duran Duran. Jeho rockom inšpirované riffy definovali zvuk 80. rokov v hitoch ako Rio či Girls on Film. Hudobník skonal pokojne doma, pričom dlhšie bojoval s rakovinou prostaty."
-  },
-  "https://www.aktuality.sk/clanok/wOZZGiL/europska-komisia-ma-pochybnosti-o-tom-ci-slovensko-splnilo-podmienky-pre-cerpanie-penazi-z-planu-obnovy/": {
-    "date": "2026-11-26",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Európska komisia má pochybnosti o splnení dvoch podmienok v ôsmej žiadosti Slovenska o platbu z plánu obnovy vo výške 548 miliónov eur. Slovensko dostatočne nepreukázalo ochranu starých lesov, biotopov hlucháňa hôrneho ani vytvorenie pilotnej oblasti pre veternú energiu."
-  },
-  "https://www.aktuality.sk/clanok/wYQONRV/donald-trump-vyuzil-sviatok-dna-vdakyvzdania-na-slovne-utoky-proti-liberalom-pristahovalcom-aj-vlastnym-federalnym-uradom/": {
-    "date": "2026-11-27",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Americký prezident Donald Trump využil sviatok Dňa vďakyvzdania na ostré útoky proti liberálom, prisťahovalcom a federálnemu štatistickému úradu. Z floridského golfového klubu obvinil svoju vládu z falšovania ekonomických údajov a nepredložil žiadne dôkazy pre svoje tvrdenia."
-  },
-  "https://www.aktuality.sk/clanok/xQSlDvX/jared-kushner-tvrdi-ze-vladimir-putin-uistil-americkych-vyjednavacov-ze-vo-vojne-na-ukrajine-nepouzije-jadrovu-zbran/": {
-    "date": "2026-11-26",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Vladimir Putin uistil amerických vyjednávačov, že nepoužije jadrové zbrane, uviedol Trumpov vyslanec Jared Kushner. Zároveň obvinil Kyjev, že decembrovým útokom na Putinovo sídlo podkopal mierové rokovania, a odmietol obvinenia z prílišnej blízkosti USA k Moskve."
-  },
-  "https://www.aktuality.sk/clanok/yr82Mk4/prisnejsi-dohlad-na-namestiach-pocas-adventu-policia-nasadi-viac-hliadok-psovodov-aj-technickych-prostriedkov/": {
-    "date": "2026-11-27",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Polícia posilňuje bezpečnostné opatrenia a hliadky na vianočných trhoch a námestiach pre hrozby v zahraničí. Na ochranu mäkkých cieľov využije uniformovaných aj civilných policajtov, kynologóv či mobilné zábrany. Návštevníkov vyzýva na zvýšenú všímavosť."
-  },
-  "https://www.pravda.sk/auto/doprava/clanok/2086609-snezenie-sposobilo-na-slovensku-desiatky-nehod-v-noci-hrozi-dalsie-nebezpecenstvo?utm_source=pravda&utm_medium=rss&utm_campaign=rss": {
-    "date": "2026-11-26",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Slovenské cesty ochromilo sneženie a poľadovica, ktoré v Bratislavskom kraji vyvolali 111 hlásení a desiatky nehôd. Skrížené kamióny blokovali premávku a viaceré úseky boli neprejazdné. V noci a piatkové ráno hrozí na cestách tvorba nebezpečnej poľadovice."
-  },
-  "https://www.pravda.sk/auto/doprava/clanok/2087249-zima-udrela-uz-aj-na-vychode-kamiony-blokovali-cesty-horske-priechody-pokryl-sneh?utm_source=pravda&utm_medium=rss&utm_campaign=rss": {
-    "date": "2026-11-27",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Zimné počasie spôsobilo dopravné komplikácie na východnom Slovensku, kde sneh a poľadovica potrápili vodičov. Horský priechod Vernár museli uzavrieť pre ťažké kamióny. Na D1 pri Budimíre sa zrazilo viacero áut a kolóny hlásili aj medzi Rákošom a Slancom."
-  },
-  "https://www.pravda.sk/auto/magazin/clanok/2084969-stellantis-tvrdo-skrta-motorsport-peugeot-konci-v-le-mans-opel-a-citroen-opustia-formulu-e?utm_source=pravda&utm_medium=rss&utm_campaign=rss": {
-    "date": "2026-11-27",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Koncern Stellantis dramaticky obmedzuje motoršport a ruší svoje továrenské programy. Opel a Citroën čoskoro opustia Formulu E a Peugeot ukončí účinkovanie v Le Mans. Ušetrených zamestnancov presunie na vývoj výkonných cestných áut a zákazníckych špeciálov."
-  },
-  "https://www.pravda.sk/auto/magazin/clanok/2085809-britske-automobilky-dali-na-zlavy-z-elektromobilov-vyse-10-miliard-libier-uz-maju-toho-dost-a-chcu-zmenu?utm_source=pravda&utm_medium=rss&utm_campaign=rss": {
-    "date": "2026-11-26",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Britské automobilky poskytli za roky 2024 a 2025 zľavy na elektromobily presahujúce 10 miliárd libier. Pre obrovské finančné zaťaženie požadujú od vlády silnejšiu podporu kupujúcich a zmiernenie povinných kvót bezemisných vozidiel."
-  },
-  "https://www.pravda.sk/auto/magazin/clanok/2086567-rusky-elektricky-uaz-skoncil-fiaskom-teraz-z-neho-chcu-urobit-nabijacku?utm_source=pravda&utm_medium=rss&utm_campaign=rss": {
-    "date": "2026-11-27",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Ruský štátom dotovaný elektrický nákladiak EVM Pro skončil fiaskom, keďže za takmer štyri roky predali len 27 kusov namiesto tisícov plánovaných ročne. Pre nezáujem a technické problémy teraz výrobca plánuje neúspešné vozidlo prebudovať na mobilnú nabíjaciu stanicu."
-  },
-  "https://www.pravda.sk/auto/magazin/clanok/2086577-chery-dieselove-hybridy-takmer-vymreli-cinania-tvrdia-ze-vyriesili-ich-najvacsi-problem?utm_source=pravda&utm_medium=rss&utm_campaign=rss": {
-    "date": "2026-11-27",
-    "status": "skip"
-  },
-  "https://www.pravda.sk/auto/magazin/clanok/2086599-posledny-sen-saabu-ide-do-drazby-moze-dostat-druhu-sancu?utm_source=pravda&utm_medium=rss&utm_campaign=rss": {
-    "date": "2026-11-27",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Vo švédskom Trollhättane sa draží elektrický sedan Emily GT, ktorý vyvinuli bývalí konštruktéri Saabu. Aukcia zahŕňa štyri prototypy, technickú dokumentáciu aj práva k projektu za vyvolávaciu cenu zhruba 1,4 milióna eur. Projekt stroskotal po páde čínskeho vlastníka Evergrande."
-  },
-  "https://www.pravda.sk/auto/magazin/clanok/2086631-dominuje-fabia-stupa-panda-a-cinania-toto-je-15-najpredavanejsich-malych-aut-na-slovensku-aj-s-cenami?utm_source=pravda&utm_medium=rss&utm_campaign=rss": {
-    "date": "2026-11-27",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Slovenský trh s malými autami klesol za desať mesiacov o 14 percent. Lídrom zostáva Škoda Fabia, no výrazne prepadla Toyota Yaris a Opel Corsa. Naopak, darí sa Fiatu a čínske automobilky zvýšili predaje o vyše 83 percent."
-  },
-  "https://www.pravda.sk/auto/novinky/clanok/2085835-leapmotor-b05-modernizacia-uz-po-roku-cinska-rychlost-ma-vsak-aj-odvratenu-tvar?utm_source=pravda&utm_medium=rss&utm_campaign=rss": {
-    "date": "2026-11-26",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Čínsky elektrický hatchback Leapmotor B05 dostal rok po uvedení na trh modernizovanú verziu. Prináša 800V architektúru, rýchlejšie nabíjanie, výkonnejší motor a veľký 17,3-palcový displej. Rýchly vývoj však znižuje zostatkovú hodnotu vozidiel nedávno zakúpených prvými zákazníkmi."
-  },
-  "https://www.pravda.sk/auto/novinky/clanok/2086559-suzuki-ignis-z-maleho-suv-sa-stal-mestsky-elektromobil-na-44-mozeme-zabudnut?utm_source=pravda&utm_medium=rss&utm_campaign=rss": {
-    "date": "2026-11-27",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Suzuki v roku 2027 vráti do Európy model Ignis ako mestský elektromobil postavený na základe japonského kei-caru. Novinka ponúkne výkon 67 kW, predný pohon, dojazd 310 km a cenovku pod 20-tisíc eur. Predchádzajúcu generáciu so spaľovacím motorom a štvorkolkou stiahli pre predpisy."
-  },
-  "https://www.pravda.sk/auto/poradna/clanok/2085793-briti-nechali-auta-soferovat-samy-o-adrenalin-nebola-nudza-ktore-to-zvladli-a-ktore-nie?utm_source=pravda&utm_medium=rss&utm_campaign=rss": {
-    "date": "2026-11-26",
-    "status": "skip"
-  },
-  "https://www.pravda.sk/auto/poradna/clanok/2085845-euro-ncap-rozbilo-dalsich-10-aut-hviezdou-je-skoda-peaq-sklamanim-nissan-leaf?utm_source=pravda&utm_medium=rss&utm_campaign=rss": {
-    "date": "2026-11-26",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Organizácia Euro NCAP otestovala desať nových áut, pričom deväť získalo päť hviezdičiek. Nová Škoda Peaq stanovila rekord v ochrane pri nehode. Jediným štvorhviezdičkovým modelom sa stal Nissan Leaf pre slabšie predchádzanie nehodám a chýbajúci stredový airbag v základe."
-  },
-  "https://www.pravda.sk/sportweb/formula-1/clanok/2086227-na-zaciatku-mal-ceskoslovensku-embecku-a-dokazal-na-nej-sialene-veci-lepsi-sofer-vraj-na-tejto-zemi-este-nebol?utm_source=pravda&utm_medium=rss&utm_campaign=rss": {
-    "date": "2026-11-27",
-    "status": "skip"
-  },
-  "https://www.pravda.sk/sportweb/ostatne-sporty/clanok/2085875-zahanbili-ste-nas-s-tym-americanom-legenda-cssr-dostala-od-komunistov-dar-a-vycitku?utm_source=pravda&utm_medium=rss&utm_campaign=rss": {
-    "date": "2026-11-26",
-    "status": "skip"
-  },
-  "https://www.pravda.sk/zdravie/dusevne-zdravie/clanok/2086171-vsade-som-hovoril-ze-milujem-svoju-pracu-potom-som-mame-povedal-ze-idem-do-vyd-baneho-divadla-oblubeny-herec-prehovoril-o-syndrome-vyhorenia?utm_source=pravda&utm_medium=rss&utm_campaign=rss": {
-    "date": "2026-11-26",
-    "status": "skip"
+    "summary": "Slovenská skokanka Kira Mária Kapustíková obsadila na Svetovom pohári vo Wisle 31. miesto a tesne nepostúpila do finále. Jej skok dlhý 117,5 metra ovplyv nil protivietor, kvôli ktorému dostala odpočet bodov a za postupom zaostala o 1,5 bodu."
   },
-  "https://www.pravda.sk/zdravie/prevencia/clanok/2081645-riziko-cukrovky-sa-moze-spajat-aj-s-tym-kde-byvate-pocujete-tieto-zvuky-mozete-byt-v-ohrozeni?utm_source=pravda&utm_medium=rss&utm_campaign=rss": {
-    "date": "2026-11-26",
+  "https://sport.aktuality.sk/ostatne-sporty/clanok/ms-americka-miesana-stafeta-zvitazila-vo-svetovom-rekorde-2026120412040241057": {
+    "date": "2026-12-04",
     "provider": "Groq/qwen/qwen3.8-27b",
     "status": "ok",
-    "summary": "Škandinávska štúdia s viac ako 142-tisíc účastníkmi preukázala, že dlhodobý hluk z cestnej dopravy zvyšuje riziko cukrovky 2. typu o 6 % pri každom náraste o 10 decibelov. Tento efekt je výraznejší u ľudí s nadváhou a pri kombinácii so znečistením ovzduším, kde môže stúpať až o 14 %."
+    "summary": "Americká miešaná štafeta v zložení Caeleb Dressel, Jack Alexy, Camille Spinková a Liberty Clarková zvíťazila na 50 m voľným spôsobom na MS v krátkom bazéne v Pekingu v novom svetovom rekorde 1:26,03 minúty. Druhé miesto obsadili Austrálčania, ktorých Američania zdolali o 41 stotín sekundy."
   },
-  "https://www.pravda.sk/zdravie/prevencia/clanok/2086045-parkinsonova-choroba-sa-nemusi-zacinat-trasenim-pribeh-znamej-spevacky-upozornil-na-nenapadne-prve-priznaky?utm_source=pravda&utm_medium=rss&utm_campaign=rss": {
-    "date": "2026-11-26",
+  "https://sport.aktuality.sk/ostatne-sporty/clanok/ms-v-plavani-grousset-zlato-100-m-motylik-peking-2026120511430618402": {
+    "date": "2026-12-05",
     "provider": "Gemini/gemini-3.5-flash-lite",
     "status": "ok",
-    "summary": "Americká speváčka Carly Simon verejne oznámila, že vo veku 83 rokov bojuje s Parkinsonovou chorobou. Jej ťažkosti sa začali zhoršenou pohyblivosťou, ktorú najskôr pripisovala operáciám kĺbov. Lekári upozorňujú, že prvé príznaky nemusia zahŕňať tras, ale aj stuhnutosť, únavu či stratu čuchu."
+    "summary": "Americká plavkyňa Gretchen Walshová triumfovala na MS v Pekingu na 100 m motýlik časom 53,20. Francúzsky plavec Leon Marchand zvíťazil na 200 m motýlik v svetovom rekorde 1:46,30."
   },
-  "https://www.pravda.sk/zdravie/prevencia/clanok/2086181-za-pocitom-plnosti-sa-moze-skryvat-vazna-diagnoza-takto-sa-moze-ohlasit-rakovina-zaludka?utm_source=pravda&utm_medium=rss&utm_campaign=rss": {
-    "date": "2026-11-27",
+  "https://sport.aktuality.sk/ostatne-sporty/clanok/skoky-na-lyziach-hektor-kapustik-diskvalifikovany-vo-wisle-2026120417254278233": {
+    "date": "2026-12-04",
     "provider": "Gemini/gemini-3.5-flash-lite",
     "status": "ok",
-    "summary": "Skorá sýtosť, nechutenstvo či tlak v bruchu môžu signalizovať vážne ochorenie vrátane rakoviny žalúdka. Rozhodujúce vyšetrenie prináša gastroskopia a histológia."
+    "summary": "Slovenský skokan na lyžiach Hektor Kapustík nepostúpil do hlavnej súťaže Svetového pohára vo Wisle. V kvalifikácii ho diskvalifikovali pre nevyhovujúci výstroj. Kvôli druhému trestu za rok musí vynechať najbližšie podujatie."
   },
-  "https://www.pravda.sk/zdravie/prevencia/clanok/2086793-neustala-unava-smad-a-caste-mocenie-tieto-nenapadne-priznaky-mozu-upozornovat-na-vazne-ochorenie?utm_source=pravda&utm_medium=rss&utm_campaign=rss": {
-    "date": "2026-11-27",
+  "https://sport.aktuality.sk/ostatne-sporty/clanok/skoky-na-lyziach-kapustikova-westmanova-sp-2026120416362524572": {
+    "date": "2026-12-04",
+    "provider": "Groq/qwen/qwen3.8-27b",
+    "status": "ok",
+    "summary": "Švédska skokanka Frida Westmanová si v piatku v poľskej Wisle pripísala premiérové víťazstvo na Svetovom pohári so ziskom 259,4 bodu. O 2,9 bodu zdolala obhajkyňu veľkého glóbusu Niku Prevcovú, ktorá sa vďaka druhému miestu posunula na čelo celkového poradia. Slovenská reprezentantka Kira Mária Kapustíková obsadila 31. miesto a tesne jej ušiel postup do finálovej tridsiatky."
+  },
+  "https://sport.aktuality.sk/ostatne-sporty/clanok/slovensko-remiza-srbsko-me-hadzana-zasluzia-viac-diakov-2026120423090633666": {
+    "date": "2026-12-05",
     "provider": "Gemini/gemini-3.5-flash-lite",
     "status": "ok",
-    "summary": "Na Slovensku sa ku koncu roka 2025 v ambulanciách liečilo 339 650 diabetikov, pričom 90,8 percenta tvoril diabetes 2. typu. Medzi varovné príznaky patrí nadmerný smäd, časté močenie či únava. Včasná diagnóza krvným testom pomáha predchádzať vážnym komplikáciám."
+    "summary": "Slovenské hádzanárky remizovali vo svojom úvodnom zápase na domácom európskom šampionáte s favorizovaným Srbskom 22:22. Získali tak prvý bod na šampionáte po dvanástich rokoch, hoci v prvom polčase prehrávali o štyri góly. V nedeľu o 15:30 ich čaká súboj proti Švédsku."
   },
-  "https://www.pravda.sk/zdravie/relax/clanok/2082467-budite-sa-v-noci-a-rano-ste-unaveni-mozno-vam-chyba-tento-jeden-vitamin?utm_source=pravda&utm_medium=rss&utm_campaign=rss": {
-    "date": "2026-11-27",
+  "https://sport.aktuality.sk/ostatne-sporty/clanok/svetovy-pohar-nori-ovladli-preteky-na-10-km-na-podium-nepustili-nikoho-ineho-2026120412555176501": {
+    "date": "2026-12-04",
     "provider": "Gemini/gemini-3.5-flash-lite",
     "status": "ok",
-    "summary": "Americká štúdia na 460 ľuďoch ukázala, že vyššia hladina vitamínu D súvisí s dlhším spánkom a menším počtom prebudení. Osoby s nedostatkom tohto vitamínu spali v priemere o 23 minút kratšie."
+    "summary": "Nórski bežci na lyžiach ovládli preteky Svetového pohára na 10 km klasicky v Trondhe ime. Zvíťazil Martin Löwström Nyenget s náskokom pred krajanmi Andreasom Fjordenom Reem a Johannesom Hösflotom Kläbom."
   },
-  "https://www.pravda.sk/zdravie/zivotosprava/clanok/2084403-toto-nenapadne-ovocie-je-nabite-antioxidantmi-prospieva-srdcu-aj-mocovym-cestam-no-ma-to-jeden-hacik?utm_source=pravda&utm_medium=rss&utm_campaign=rss": {
-    "date": "2026-11-26",
+  "https://sport.aktuality.sk/ostatne-sporty/clanok/zradilo-ju-rameno-vymenila-volejbal-za-ruru-suspeak-2026112009462875828": {
+    "date": "2026-12-04",
     "status": "skip"
   },
-  "https://zive.aktuality.sk/clanok/5LgufWT/slovaci-maju-nakupnu-horucku-hromadne-kupovali-gta-vi-co-vidi-velka-banka-v-statistikach/": {
-    "date": "2026-11-27",
+  "https://sport.aktuality.sk/sport-extra/clanok/adela-camp-nou-spotify-preklep-2026120412490821990": {
+    "date": "2026-12-05",
     "provider": "Gemini/gemini-3.5-flash-lite",
     "status": "ok",
-    "summary": "Hra GTA VI vyšla 19. novembra 2026 za cenu od 80 do takmer 100 eur. Podľa údajov ČSOB bol záujem na Slovensku výrazný, pričom až 37 percent nákupov nastalo v poslednom týždni pred vydaním. Na platforme PlayStation si 55 percent hráčov zvolilo drahšiu verziu Ultimate. Medián veku kupujúcich bol 33 rokov a muži uskutočnili 86 percent sledovaných platieb."
+    "summary": "Meno slovenskej speváčky Adély Jergovej sa objavilo na reklamných plochách štadióna Camp Nou počas zápasu La Ligy. Platforma Spotify ju v kampani prezentovala s chybou ako Adelá."
   },
-  "https://zive.aktuality.sk/clanok/6rj40bi/do-mobilov-a-pocitacov-sa-nastahoval-novy-mozog-nevidite-ho-no-zmeni-vsetko/": {
-    "date": "2026-11-27",
+  "https://sport.aktuality.sk/sport-extra/clanok/aurimas-didzbalis-doping-olympijsky-bronz-rio-2026120312141535840": {
+    "date": "2026-12-05",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Litovský vzpierač Aurimas Didžbalis čelí hrateľnej strate bronzu z OH 2016 po tom, čo opätovná analýza vzorky odhalila steroid metandienón. Hoci príde o medailu, vďaka legislatívnej medzere mu pravdepodobne zostane zachovaná doživotná renta od štátu."
+  },
+  "https://touchit.sk/claude-apple-watch/947852/": {
+    "date": "2026-12-03",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Spoločnosť Anthropic sprístupnila aplikáciu Claude pre hodinky Apple Watch. Používatelia môžu priamo zo zápästia využívať hlasový asistent, prepínať modely a pokračovať v predchádzajúcich konverzáciách."
+  },
+  "https://touchit.sk/google-kalkulacka-nove-funkcie/949247/": {
+    "date": "2026-12-03",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Google vydal beta verziu aplikácie Kalkulačka 10.0, ktorá prináša zabudovaný prevod mien a viac ako 130 kurzov zo služby Google Finance. Okrem mien podporuje aj prevod ďalších 14 fyzikálnych veličín. Na smartfónoch Pixel 11 pripravuje funkciu Ask Math na postupné vysvetľovanie úloh."
+  },
+  "https://touchit.sk/samsung-galaxy-s27-europske-ceny/949650/": {
+    "date": "2026-12-04",
     "status": "skip"
   },
-  "https://zive.aktuality.sk/clanok/CiskA70/japonsky-rover-bude-na-mesiaci-plnit-specialnu-misiu/": {
-    "date": "2026-11-26",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Japonská vesmírna agentúra JAXA predstavila testovací model rovera, ktorý má v roku 2028 pátrať po vode na južnom póle Mesiaca. Misia LUPEX vzniká v spolupráci s Indiou a cieľom je využiť získanú vodu na výrobu raketového paliva pre budúce vesmírne misie."
-  },
-  "https://zive.aktuality.sk/clanok/FC2LwUd/koniec-starlinku-aj-modernych-technologii-ruska-jadrova-zbran-vo-vesmire-by-nas-vratila-o-desatrocia-spat/": {
-    "date": "2026-11-27",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Rusko môže koncom roka vypustiť družicu Sputnik-S s jadrovou bombou, čo varujú spravodajské služby NATO. Zbraň by na nízkej obežnej dráhe mohla elektromagnetickým impulzom zničiť satelity a komunikačné siete."
-  },
-  "https://zive.aktuality.sk/clanok/LrYePXV/najlepsi-tv-balik-na-slovensku-porovnanie-cien-tv-stanic-a-sluzieb-v-roku-2026/": {
-    "date": "2026-11-26",
+  "https://touchit.sk/seria-google-pixel-11-je-pripravena-pre-grapheneos-sukromnejsi-system-pride-uz-coskoro/949167/": {
+    "date": "2026-12-03",
     "status": "skip"
   },
-  "https://zive.aktuality.sk/clanok/OUg5CtS/suzuki-vytiahlo-maly-elektromobil-ma-minibateriu-cena-moze-prekvapit/": {
-    "date": "2026-11-26",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Suzuki predstavilo nový mestský elektromobil Ignis s dĺžkou 3,57 metra a predným pohonom s výkonom 67 kW. Vozidlo dostalo L FP batériu s kapacitou 26 kWh a na európsky trh dorazí v lete budúceho roka."
-  },
-  "https://zive.aktuality.sk/clanok/Q3epVH1/zalohujete-no-aj-tak-mozete-prist-o-data-expert-vysvetluje-kde-sa-robi-chyba-najcastejsie/": {
-    "date": "2026-11-26",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Samotná synchronizácia dát nie je záloha, lebo útočník môže zašifrovať aj zrkadlenú kópiu. Bezpečnosť zvyšujú nemenné zálohy, ktoré úložisko nedovolí vymazať ani prepísať."
-  },
-  "https://zive.aktuality.sk/clanok/SxhMz3I/hbo-max-apple-tv-aj-atraktivny-sport-za-14-eur-tento-operator-dava-vyraznu-zlavu-a-nema-viazanost/": {
-    "date": "2026-11-27",
+  "https://touchit.sk/strava-smart-hodinky-za-rok-2026/949302/": {
+    "date": "2026-12-04",
     "status": "skip"
   },
-  "https://zive.aktuality.sk/clanok/TERHmlt/4ka-prekvapila-novou-televiznou-sluzbou-na-uvod-je-zadarmo/": {
-    "date": "2026-11-27",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Operátor 4ka spustil novú internetovú televíziu bez viazanosti, ktorá funguje s akýmkoľvek pripojením. Základný balík 40 staníc stojí 12 eur mesačne a ponúka sedemdňové skúšobné obdobie zadarmo. Súčasťou služby je desaťdňový archív, nahrávanie a podpora až desiatich zariadení."
+  "https://touchit.sk/tap-to-share-android-prehlad/947929/": {
+    "date": "2026-12-03",
+    "status": "skip"
   },
-  "https://zive.aktuality.sk/clanok/U6w9e9p/nasa-zmenila-narazom-sondy-tvar-a-pohyb-asteroidu/": {
-    "date": "2026-11-26",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Zámerná zrážka sondy DART s asteroidom Dimorphos v septembri 2022 vytvorila kráter veľký ako štadión, zmenila tvar telesa a spôsobila jeho chaotické otáčanie. Nové snímky z misie Hera odhalili skrátenie obežnej doby telesa a stovky okolitých skál, ktoré môžu ohroziť plánované pristátie družíc."
+  "https://touchit.sk/vedia-slovaci-o-inteligentnych-technologiach-v-modernych-domacich-spotrebicoch-a-vedia-ich-vyuzivat/947971/": {
+    "date": "2026-12-05",
+    "status": "skip"
   },
-  "https://zive.aktuality.sk/clanok/XqlQODR/velka-zmena-v-o2-tv-novu-sluzbu-bude-mat-od-arabskeho-spolumajitela-pozname-detaily/": {
-    "date": "2026-11-26",
-    "provider": "Gemini/gemini-3.5-flash-lite",
-    "status": "ok",
-    "summary": "Operátor O2 začína presúvať klientov na novú televíznu platformu od firmy evision zo skupiny e&. Väčšina používateľov získa modernejšie prostredie, samostatné profily a podporu Apple TV do Vianoc. Existujúce nahrávky a nastavenia sa však neprenesú."
+  "https://touchit.sk/vianocne-zlavy-so-xiaomi-usetrite-pri-kupe-smartfonu-televizora-aj-produktu-do-domacnosti/948962/": {
+    "date": "2026-12-03",
+    "status": "skip"
   },
-  "https://zive.aktuality.sk/clanok/ZGITz1T/slovensky-operator-da-tri-stanice-zadarmo-na-mesiac-na-vianoce-takmer-vsetky/": {
-    "date": "2026-11-27",
+  "https://www.aktuality.sk/clanok/0N1VA7u/v4-rokovala-v-bratislave-s-usa-o-bezpecnosti-europy-temou-bola-energia-obrana-aj-kyberneticke-hrozby/": {
+    "date": "2026-12-04",
     "provider": "Gemini/gemini-3.5-flash-lite",
     "status": "ok",
-    "summary": "Operátor Satro sprístupní počas decembra 2026 tri tematické stanice zadarmo pre všetkých zákazníkov digitálnej káblovej a internetovej televízie. Počas vianočných sviatkov navyše dočasne odomkne takmer všetky platené programové balíčky."
+    "summary": "Poradcovia štátov V4 rokovali v Bratislave s námestníčkou šéfa diplomacie USA Allison Hookerovou o bezpečnosti, energetike a kybernetických hrozbách. Účastníci potvrdili záväzok k silnému transatlantickému partnerstvu a prediskutovali vojnu na Ukrajine."
   },
-  "https://zive.aktuality.sk/clanok/ajFUcPv/ai-agent-ktory-testuje-pristupnost-webu-aj-nevidiaci-programator-konferencia-pristupne-2026-je-aj-pre-vyvojarov/": {
-    "date": "2026-11-26",
+  "https://www.aktuality.sk/clanok/0XOkR4r/europska-komisia-analyzuje-slovensku-novelu-trestneho-poriadku-ktora-rusi-trestny-cin-takzvaneho-prikrmovania/": {
+    "date": "2026-12-03",
     "provider": "Gemini/gemini-3.5-flash-lite",
     "status": "ok",
-    "summary": "Štvrtý ročník bezplatnej konferencie Prístupne 2026 sa uskutoční 1. decembra v Bratislave a online. Podujatie pre vývojárov a dizajnérov prinesie témy ako AI testovanie či elektronický podpis pre nevidiacich. Zákon o prístupnosti platí už rok a pol, no mnoho e-shopov stále nespĺňa normy."
+    "summary": "Európska komisia analyzuje schválenú novel u Trestného poriadku, ktorá ruší trestný čin prikrmovania. Opozícia varuje pred stratou 450 miliónov eur z Plánu obnovy. Vláda však plánuje legislatívu upraviť."
   },
-  "https://zive.aktuality.sk/clanok/fRXilp4/nvidia-pozastavila-vyvoz-cipov-do-styroch-azijskych-krajin/": {
-    "date": "2026-11-26",
+  "https://www.aktuality.sk/clanok/1rc2Zk2/koalicia-premiera-fica-schvalila-nieco-este-horsie-nez-je-amnestia-pre-ferencaka-upozornil-byvaly-sef-naky/": {
+    "date": "2026-12-03",
     "provider": "Gemini/gemini-3.5-flash-lite",
     "status": "ok",
-    "summary": "Spoločnosť Nvidia pozastavila vývoz čipov do štyroch krajín juhovýchodnej Ázie pre podozrenia zo špionáže spojené s generálnym riaditeľom Jensenom Huangom. Opatrenie sa týka Singapuru, Thajska, Malajzie a Indonézie, pričom reaguje aj na obchádzanie amerických sankcií čínskymi firmami."
+    "summary": "Koalícia schválila zrušenie trestného činu prijímania nenáležitej výhody, čím zastavila stíhania poslanca Ferenčáka, ministra vnútra a premiéra Fica. Bývalý šéf NAKA Ľubomír Daňko varuje, že krok slúži ako ochrana pre politikov a zmarí vyšetrovanie korupcie."
   },
-  "https://zive.aktuality.sk/clanok/vIrDrdE/predrazeny-pausal-ci-predplatne-maju-svoj-vyznam-psychologicka-pasca-zabera-nielen-na-ludi/": {
-    "date": "2026-11-27",
+  "https://www.aktuality.sk/clanok/1rc2Zk2/koalicia-premiera-fica-schvalila-nieco-este-horsie-nez-je-amnestia-pre-ferencaka/": {
+    "date": "2026-12-03",
     "provider": "Gemini/gemini-3.5-flash-lite",
     "status": "ok",
-    "summary": "Efekt návnady mení vnímanie cien u ľudí a podľa nového experimentu Sydneyskej univerzity láka aj voľne žijúce potkany do pascí. Hlodavce vstupovali do tunelov až o 83 percent častejšie, keď mali pri vchode k dispozícii nedostupnú, no lákavú pochúťku."
+    "summary": "Parlamentná koalícia schválila zrušenie trestného činu prijímania nenáležitej výhody, známeho ako prikrmovanie. Tento krok zastaví prebiehajúce stíhania vrátane káuz poslanca Ferenčáka, ministra vnútra Šutaja Eštoka a premiéra Fica."
+  },
+  "https://www.aktuality.sk/clanok/3eM35LF/donald-trump-sa-pozrie-na-navrh-zakona-o-zverejneni-dalsich-epsteinovych-spisov/": {
+    "date": "2026-12-04",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Americký Kongres schválil návrh zákona o transparentnosti Epsteinových spisov II, ktorý umožňuje žalovať ministerstvo spravodlivosti pre utajovanie dokumentov. Prezident Donald Trump vyhlásil, že sa na legislatívu pozrie, pričom rezort spravodlivosti ju kritizoval. Nový zákon má prinútiť úradníkov odhaliť spisy o klientoch Jeffreyho Epsteina."
+  },
+  "https://www.aktuality.sk/clanok/4yEOK0o/peter-magyar-kritizuje-vazobne-stihanych-poslancov-fidesz-kdnp-za-to-ze-sa-nevzdali-mandatov-a-nadalej-poberaju-plat/": {
+    "date": "2026-12-03",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Maďarský premiér Péter Magyar kritizoval väzobne stíhaných poslancov Miklósa Sesztáka a Balázsa Hankóa za to, že sa nevzdali mandátov a naďalej poberajú štátny plat. Obaja politici čelia od jesene obvineniam z miliardových úplatkov a sprenevery dotácií, pričom vinu odmietajú."
+  },
+  "https://www.aktuality.sk/clanok/5e7HmYF/pocasie-predpoved-na-piatok/": {
+    "date": "2026-12-03",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Slovensko čaká ďalšia mrazivá noc s nočnými teplotami od -2 do -8 stupňov, pričom v údoliach pri zmenšenej oblačnosti klesnú až na -14 stupňov. Cez deň bude prevládať jasno až polooblačno a najvyššie denné teploty dosiahnu -3 až 4 stupne Celzia."
+  },
+  "https://www.aktuality.sk/clanok/61GDeEn/co-sa-v-roku-2026-sledovalo-najviac-hokej-vedie-futbal-dobieha/": {
+    "date": "2026-12-03",
+    "status": "skip"
+  },
+  "https://www.aktuality.sk/clanok/6Z4AkHa/ministerstvo-dopravy-nateraz-nepocita-s-pokracovanim-podpory-primestskych-autobusov-a-mhd-v-krajskych-mestach/": {
+    "date": "2026-12-03",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Ministerstvo dopravy potvrdilo, že po skončení aktuálnej podpory nepočíta s pokračovaním zľavneného cestovného o 50 percent v prímestských autobusoch a MHD. Lacnejšie cestovanie o polovicu pokračuje od decembra už len na železnici, pričom toto predĺženie bude štát stáť ďalších 5,3 milióna eur."
+  },
+  "https://www.aktuality.sk/clanok/7YXH4tq/saudska-arabia-celi-dalsiemu-utoku-husiov-koalicia-oznamila-zostrelenie-rakety/": {
+    "date": "2026-12-05",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Vojenská koalícia vedená Saudskou Arábiou v sobotu zostrelila balistickú raketu, ktorú jemenskí húsíovia odpálili na Rijád. Ide o ďalší útok v rámci dlhoročného konfliktu, pričom predchádzajúce úlomky nedávno zranili štyroch ľudí v centre hlavného mesta."
+  },
+  "https://www.aktuality.sk/clanok/7mGpqmS/europska-unia-chce-znizit-pocet-turistickych-viz-pre-ruskych-obcanov-na-minimum-v-bruseli-to-oznamilo-irske-predsednictvo/": {
+    "date": "2026-12-03",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Ministri vnútra EÚ sa v Bruseli prihlásili k výraznému sprísneniu vízovej politiky a chcú znížiť počet turistických víz pre ruských občanov na minimum. Schengenské krajiny vydali Rusom tento rok 450-tisíc víz, čo Brusel označuje za príliš veľa. EK má predložiť návrh pravidiel začiatkom roka."
+  },
+  "https://www.aktuality.sk/clanok/83CGt8v/deti-v-krytoch-a-byty-v-tme-zakulisie-zimy-aku-si-v-europe-nevieme-predstavit/": {
+    "date": "2026-12-03",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Nočné ruské útoky na energetiku Kyjeva spôsobili núdzové výpadky prúdu a zastavenie mestskej dopravy. Slovenské organizácie preto spustili zbierku Teplo pre Ukrajinu 2.0 na dodávku desiatich modulárnych kotolní."
+  },
+  "https://www.aktuality.sk/clanok/9D1HlGX/jaroslav-nad-slubuje-vratit-nakradnuty-majetok-politikov-vraj-ho-vyorie-v-dubaji-a-vietname/": {
+    "date": "2026-12-05",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Strana Demokrati a Progresívne Slovensko ohlásili na spoločnom sneme cieľ vyhrať budúcoročné parlamentné voľby. Šéf Demokratov Jaroslav Naď varoval pred možnou manipuláciou volieb vládnou mocou. Program strany s názvom Hlboká orba zahŕňa majetkové previerky politikov a prísnejšie tresty za korupciu."
+  },
+  "https://www.aktuality.sk/clanok/9Z3Ygqv/pocasie-predpoved-na-stvrtok/": {
+    "date": "2026-12-03",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Nad strednou Európou pôsobí tlaková výš a od severozápadu postupuje studený front. Dnes bude jasno až zamračené s dennou teplotou od -7 do 7 stupňov. Na severe hrozí slabé sneženie a namŕzajúce mrholenie, na horách bude teplejšie."
+  },
+  "https://www.aktuality.sk/clanok/Ahm2O9y/cakaju-nas-tazke-casy-varuje-sefka-mi6-rusko-podla-nej-stupnuje-svoje-operacie-v-europe/": {
+    "date": "2026-12-05",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Šéfka britskej MI6 Blaise Metreweliová varovala pred stupňovaním ruských sabotáží, špionáže a kybernetických útokov v Európe. Rusko podľa nej nezvláda boje na Ukrajine, kde mesačne prichádza o približne 50-tisíc vojakov. Zároveň upozornila na rastúce hrozby umelej inteligencie."
+  },
+  "https://www.aktuality.sk/clanok/BnfFn9V/progresivne-slovensko-navrhuje-zmenu-v-poplatkoch-za-komunalny-odpad/": {
+    "date": "2026-12-05",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Hnutie Progresívne Slovensko predložilo novelu zákona, ktorá má samosprávam umožniť financovať osvetu a opätovné použitie vecí z výnosov poplatkov za odpad. Cieľom je odstrániť právnu neistotu obcí pri financovaní preventívnych opatrení a znížiť množstvo odpadu."
+  },
+  "https://www.aktuality.sk/clanok/FKduuN2/bitcoin-pod-psychologickou-hranicou-50-tisic-usd-investori-spanikarili-pre-hrozbu-prelomenia-sifrovania-ai/": {
+    "date": "2026-12-04",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Cena Bitcoinu klesla pod hranicu 50-tisíc USD a stratila päť percent hodnoty. Výpredaj vyvolali varowania americkej NSA pred rizikami umelej inteligencie, ktorá by mohla v budúcnosti prelomiť kryptografické zabezpečenie digitálnych aktív."
+  },
+  "https://www.aktuality.sk/clanok/GcpX9x6/prieskum-odhalil-kolko-percent-slovakov-neveri-ze-si-premier-fico-plati-lety-do-chorvatska-z-oficialnych-prijmov/": {
+    "date": "2026-12-03",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Prieskum agentúry Focus ukázal, že 52 percent Slovákov neuverilo premiérovi Ficovi, že si súkromné lety do Chorvátska za tisíce eur platí z oficiálnych príjmov. Dôveru mu vyjadrilo 41 percent opýtaných, pričom postoje sa výrazne líšia podľa politických preferencií voličov."
+  },
+  "https://www.aktuality.sk/clanok/HAtdeWc/pocasie-predpoved-na-sobotu/": {
+    "date": "2026-12-04",
+    "provider": "Groq/qwen/qwen3.8-27b",
+    "status": "ok",
+    "summary": "V noci sa na Slovensku objavia mrznúce zrážky a hustá hmla, pričom teploty klesnú na -2 až -7 stupňov, v údoliach až na -12. Sobota bude na mnohých miestach slnečná s maximálnymi teplotami 0 až 5 stupňov, na severe však okolo -2. Nad pásmom lesa bude fúkať prudký až búrlivý vietor."
+  },
+  "https://www.aktuality.sk/clanok/HhsLYJ9/preco-si-firemne-auto-radsej-prenajat-arval-pomaha-firmam-setrit-cas-aj-planovat-naklady/": {
+    "date": "2026-12-04",
+    "status": "skip"
+  },
+  "https://www.aktuality.sk/clanok/Hkqjimd/elon-musk-minul-na-volby-vyse-500-milionov-dolarov-po-drvivej-porazke-republikanov-hovori-ze-sa-citi-hlupo/": {
+    "date": "2026-12-04",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Elon Musk minul na tohtoročné voľby do Kongresu prostredníctvom America PAC celkovo 515 miliónov dolárov. Stal sa tak najväčším politickým donorom. Po drvivej porážke republikánov, ktorí nezískali kontrolu nad parlamentom, vyhlásil, že sa cíti hlúpo."
+  },
+  "https://www.aktuality.sk/clanok/IVE4ByN/britska-policia-zadrzala-dvojicu-podozrivu-zo-spoluprace-s-iranskou-tajnou-sluzbou/": {
+    "date": "2026-12-03",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Britská polícia zadržala 45-ročného muža a 28-ročnú ženu pre podozrenie z pomoci iránskej tajnej službe. Obaja sú vo väzbe pre porušenie zákona o národnej bezpečnosti. Podľa polície verejnosti bezprostredné nebezpečenstvo nehrozí."
+  },
+  "https://www.aktuality.sk/clanok/Im0NKRu/izrael-moze-cakat-koniec-netanjahuovej-vlady-rokovania-vsak-sprevadzaju-rozpory/": {
+    "date": "2026-12-03",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Šestica poslancov strany bývalého izraelského premiéra Naftaliho Bennetta začala samostatné rokovania o zostavení novej vlády pod vedením Gadiho Eizenkota. Urobili tak po tom, čo Bennett odmietol podporiť kabinet závislý od hlasov hlavných arabských strán."
+  },
+  "https://www.aktuality.sk/clanok/JrrEfZY/etiopia-meni-parlamentny-system-na-prezidentsky-sucasny-premier-abiy-ahmed-zlozi-prezidentsku-prisahu-9-aprila/": {
+    "date": "2026-12-03",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Etiópia schválila ústavné zmeny, ktorými prechádza z parlamentného systému na prezidentské zriadenie. Súčasný premiér Abiy Ahmed zloží prezidentskú prísahu 9. apríla na šesťročné obdobie. Novela zahŕňa aj liberalizáciu pôdy a rozšírenie úradných jazykov na päť."
+  },
+  "https://www.aktuality.sk/clanok/KEw66wf/pocasie-predpoved-na-sobotu/": {
+    "date": "2026-12-05",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Po okraji tlakovej výše k nám proudí chladný vzduch od severovýchodu. Sobota je prevažne slnečná, no miestami s hmlou, nízkou oblačnosťou a ojedinelými mrznúcimi zrážkami. Najvyššia denná teplota dosiahne nula až päť, na severe a pri hmle okolo mínus dva stupne."
+  },
+  "https://www.aktuality.sk/clanok/KVDRQWv/z-ruiny-plnej-potkanov-vybudovali-firmu-ktorej-dzemy-pozna-cele-slovensko/": {
+    "date": "2026-12-03",
+    "status": "skip"
+  },
+  "https://www.aktuality.sk/clanok/LRQhJlT/americki-zakonodarcovia-ziadaju-vymenu-witkoffa-kritizuju-jeho-ustretovost-voci-kremlu/": {
+    "date": "2026-12-03",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Skupina 38 amerických zákonodarcov vyzvala na výmenu osobitného vyslanca Stevea Witkoffa pre jeho ústretový postoj ku Kremлю a konflikty záujmov. Žiadajú diplomata schváleného Senátom."
+  },
+  "https://www.aktuality.sk/clanok/LV6bTMS/rakusko-sprisnuje-vojensku-sluzbu-povinni-odsluzia-devat-mesiacov-civilkari-mozu-az-jedenast/": {
+    "date": "2026-12-04",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Rakúsko predĺži povinnú vojenskú službu zo šiestich na deväť mesiacov a civilnú až na jeden ásť. Reformu, ktorá má reagovať na ruskú inváziu na Ukrajinu, schváli parlament začiatkom roka 2027."
+  },
+  "https://www.aktuality.sk/clanok/M6ncV1H/reforma-prispevku-na-opatrovanie-kto-bude-dostavat-peniaze-a-kto-ich-vyberie-za-cloveka-s-demenciou/": {
+    "date": "2026-12-03",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Od 1. januára 2027 sa mení systém opatrovania, pričom príspevok dostane priamo odkázaný človek namiesto opatrovateľa. Reforma ruší testovanie príjmu a povoľuje striedanie. Odborníci však varujú pred hroziacim chaosom a nedostatkom kapacít sociálnych služieb v regiónoch."
+  },
+  "https://www.aktuality.sk/clanok/NEjUdak/putin-sa-obava-ze-skonci-ako-popraveny-diktator-europa-pri-nom-spravila-chybu-tvrdi-znamy-rusky-spisovatel-zygar/": {
+    "date": "2026-12-04",
+    "status": "skip"
+  },
+  "https://www.aktuality.sk/clanok/NFlmi0t/vo-finsku-nemusia-tak-silno-kurit-maju-iny-sposob-ako-si-dopriat-doma-teplo/": {
+    "date": "2026-12-03",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Fíni vyvinuli metódu krížovej izolácie drevostavieb, ktorá účinne odstraňuje tepelné mosty a udržiava teplo celé desaťročia. Systém využíva dvojvrstvovú minerálnu vlnu umiestnenú kolmo na seba, čím úplne prekryje drevené stĺpiky konštrukcie a zabráni únikom tepla."
+  },
+  "https://www.aktuality.sk/clanok/ONnudiA/tragicky-poziar-domova-pre-seniorov-v-cesku-jeden-clovek-zomrel-po-dalsich-patraju/": {
+    "date": "2026-12-04",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Pri požiari domova pre seniorov v českom Rýmařove zomrel jeden človek a časť budovy sa zrútila. Hasiči zachránili štyroch ľudí a po ďalších pátrajú. Plamene sa na objekt rozšírili z horiaceho auta."
+  },
+  "https://www.aktuality.sk/clanok/QFUGQsx/vianocne-prazdniny-16-dni-no-niektore-deti-mozno-budu-doma-dlhsie-shmu-prezradil-ake-ocakavat-pocasie-na-sviatky/": {
+    "date": "2026-12-04",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Školské vianočné prázdniny trvajú 16 dní, no vďaka riaditeľskému voľnu sa môžu predĺžiť až na 19 dní. Po mrazivom začiatku decembra očakáva SHMÚ počas sviatočného týždňa teplotne nadpriemerné počasie."
+  },
+  "https://www.aktuality.sk/clanok/SxeUNbL/udajny-rozhovor-macrona-s-burnhamom-vyvolal-diplomaticky-spor-pariz-a-londyn-ho-oznacili-za-podvrh/": {
+    "date": "2026-12-04",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Francúzsko si predvolá ruského diplomata pre údajný prepis rozhovoru prezidenta Macrona a premiéra Burnhama, ktorý Paríž a Londýn označili za hrubý falzifikát. Falošný dokument tvrdí, že Macron vyzýval na predĺženie vojny na Ukrajine do roku 2029. Moskva už predtým kvôli tejto konverzácii predvolala oboch veľvyslancov."
+  },
+  "https://www.aktuality.sk/clanok/TuOfU3b/vladimir-putin-sa-na-samite-g20-v-usa-nezucastni/": {
+    "date": "2026-12-04",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Ruský prezident Vladimir Putin sa nezúčastní na decembrovom samite G20 v americkom Miami, kde ho nahradí minister zahraničných vecí Sergej Lavrov. Biely dom Putina predtým pozval napriek nezhodám pre vojnu na Ukrajine, čím nevyužije šancu na osobné rokovania s Donaldom Trumpom."
+  },
+  "https://www.aktuality.sk/clanok/Tz5VxeB/ford-stahuje-takmer-800-tisic-aut-pre-unik-oxidu-uholnateho-poruchu-spajaju-s-dvoma-umrtiami/": {
+    "date": "2026-12-03",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Ford sťahuje takmer 800-tisíc SUV modelov Bronco Sport a Escape pre riziko úniku oxidu uhoľnatého do interiéru. Defekt na katalyzátore úzko súvisí s dvoma úmrtiami. Problém sa prejavuje prasklinami a výfukovými plynmi v kabíne najmä pri dlhšom voľnobehu."
+  },
+  "https://www.aktuality.sk/clanok/U6VFYYe/preteky-v-ai-zbrojeni-vitaz-ziska-vyhodu-na-bojisku-europa-sa-prizera/": {
+    "date": "2026-12-04",
+    "status": "skip"
+  },
+  "https://www.aktuality.sk/clanok/UWSGPur/mark-carney-predstavil-novy-klimaticky-plan-a-priznal-ze-kanada-nesplni-emisne-ciele-predchadzajucej-vlady/": {
+    "date": "2026-12-03",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Kanadský premiér Mark Carney priznal, že krajina nesplní emisné ciele predošlej vlády do roku 2030. Namiesto pôvodného 40-percentného poklesu klesnú emisie len o štvrtinu. Carney zrušil uhlíkovú daň, podporil nový ropovod a ohlásil masívne investície do energetiky."
+  },
+  "https://www.aktuality.sk/clanok/Uv6XTHT/ai-v-poistovnictve-zrychluje-likvidaciu-skod-ludsky-kontakt-vsak-nenahradza/": {
+    "date": "2026-12-04",
+    "status": "skip"
+  },
+  "https://www.aktuality.sk/clanok/VecJwjW/polsky-orlen-kritizuje-plan-litvy-zaviest-33-percentnu-dan-na-mimoriadne-zisky-palivovych-firiem-na-posilnenie-obrany/": {
+    "date": "2026-12-03",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Litva plánuje zaviesť 33-percentnú daň na mimoriadne zisky palivových firiem za roky 2026 až 2027 na posilnenie armády proti Rusku. Získať chce až 500 miliónov eur. Proti zámeru ostro protestuje poľský Orlen, ktorý v krajine vlastní jedinú rafinériu. Koncern tvrdí, že daň mieri priamo na neho, je protiústavná a ohrozuje investíciu za 640 miliónov."
+  },
+  "https://www.aktuality.sk/clanok/W2RM5Qk/cert-bradaty-muz-a-hluk-su-pre-mnohe-deti-privela-takto-im-pomozete-zvladnut-mikulasa-bez-slz/": {
+    "date": "2026-12-04",
+    "status": "skip"
+  },
+  "https://www.aktuality.sk/clanok/WDk2ktk/na-slovensku-vyzbierali-6200-biologickych-vzoriek-medveda-hnedeho-na-odhad-jeho-populacie/": {
+    "date": "2026-12-03",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Na Slovensku vyzbierali 6200 biologických vzoriek medveďa hnedého na určenie jeho skutočnej populácie. Viac ako tri štvrtiny pochádzajú z desiatich okresov stredného a severného Slovenska. Výsledky genetických analýz vzoriek zverejnia v budúcom roku."
+  },
+  "https://www.aktuality.sk/clanok/WHxHdPQ/podnikatela-vylakali-esemeskou-a-jeden-z-nich-muza-bestialne-ubil-usvedcila-ich-zakrvavena-bankovka/": {
+    "date": "2026-12-03",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Najvyšší súd potvrdil tresty 20 a 24 rokov pre Erika Kollára a Ladislava Szalaia za brutálnu vraždu podnikateľa Tibora Szűcsa z mája 2023. Obeť vylákali do domu v Trávniku pod zámienkou splatenia dlhu, kde ju napadli guľovnicou a tupým predmetom."
+  },
+  "https://www.aktuality.sk/clanok/XYOqUz1/dansko-a-francuzsko-prehlbia-spolupracu-v-oblasti-jadroveho-odstrasovania/": {
+    "date": "2026-12-03",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Dánsko a Francúzsko podpíšu vyhlásenie o zámere posilniť spoluprácu v oblasti jadrového odstrašovania. Dánska premiérka Mette Frederiksenová rokujúca v Paríži s prezidentom Emmanuelom Macronom reaguje na rastúcu neistotu a ruské hrozby v Európe."
+  },
+  "https://www.aktuality.sk/clanok/XeHU8T7/dieta-neprezilo-incident-s-clnom-v-lamansskom-prielive-policia-vysetruje-okolnosti/": {
+    "date": "2026-12-04",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "V Lamanšskom prielive zomrelo dieťa v školskom veku po incidente s malým člnom. Dievča previezli vrtuľníkom do nemocnice, kde neskôr skonalo, a polícia prípad vyšetruje. Pri pokusoch preplávať prieliv zahynulo tento rok už najmenej 30 ľudí."
+  },
+  "https://www.aktuality.sk/clanok/YaRx5CT/americka-stihacka-havarovala-nad-hormuzskym-prielivom-trump-nevylucuje-jej-zostrelenie/": {
+    "date": "2026-12-05",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Nad Hormuzským prielivom havarovala americká stíhačka F-16 a jej pilot sa po záchranách bezposádkovým plavidlom nachádza v poriadku. Prezident Trump zatiaľ nevylúčil jej zostrelenie. Incident zvýšil napätie v regióne a vyvolal otázky o ďalšom postupe USA."
+  },
+  "https://www.aktuality.sk/clanok/Zd9JMvU/medzinarodne-stabilizacne-sily-planuju-v-pasme-gazy-nasadit-do-60-dni-az-500-vojakov-zakladnu-vybuduju-v-rafahu/": {
+    "date": "2026-12-03",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Medzinárodné stabilizačné sily plánujú v P ásme Gazy nasadiť do 60 dní až 500 vojakov, pričom svoju základňu vybudujú v meste Rafah. Cieľom misie je podpora humanitárnej pomoci a odzbrojenie Hamasu. Vysídlené obyvateľstvo v zdevastovanej oblasti však okrem útokov čelí aj záplavám."
+  },
+  "https://www.aktuality.sk/clanok/aJNy5iw/christine-lagardova-mieri-z-cela-ecb-do-davosu-novou-sefkou-svetoveho-ekonomickeho-fora-sa-stane-v-marci-2027/": {
+    "date": "2026-12-04",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Odchádzajúca prezidentka ECB Christine Lagardová prevezme v marci 2027 vedenie Svetového ekonomického fóra v Davose. Z funkcie šéfky centrálnej banky odíde predčasne už 7. februára 2027. Skúsená líderka v minulosti šéfovala aj MMF či francúzskemu ministerstvu financií."
+  },
+  "https://www.aktuality.sk/clanok/c2xIngZ/svedsko-zvazi-prijatie-eura-nova-vlada-chce-nastartovat-hospodarsky-rast/": {
+    "date": "2026-12-04",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Švédsky premiér Ulf Kristersson predstavil priority novej menšinovej vlády zameranej na hospodársky rast a znižovanie daní. Kabinet zriadi komisiu, ktorá preskúma prípadné prijatie eura. Koalícia bude pokračovať aj v podpore Ukrajiny a prezbrojovaní armády."
+  },
+  "https://www.aktuality.sk/clanok/dSLV68e/co-robit-ak-sa-pod-vami-prebori-lad-hasici-vysvetluju-ako-si-zachranit-zivot/": {
+    "date": "2026-12-05",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Pri preborení ľadu treba zachovať pokoj, zachytiť sa okraja a pokúsiť sa dostať na ľad kopaním nôh. Po vytiahnutí sa treba odplaziť na breh vo vodorovnej polohe. Svedkovia nesmú vstupovať na ľad priamo, ale majú volať záchranrov a podať predmet z bezpečia."
+  },
+  "https://www.aktuality.sk/clanok/e1xN2Id/juraj-blanar-a-martina-simkovicova-spolocne-odsudili-stredajsie-ruske-dronove-utoky-v-kyjeve/": {
+    "date": "2026-12-03",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Slovenskí ministri Juraj Blanár a Martina Šimkovičová odsúdili stredajšie ruské dronové útoky v Kyjeve. Nálety si vyžiadali obete medzi civilistami a poškodili budovu nemeckého veľvyslanectva aj Národnú operu Ukrajiny."
+  },
+  "https://www.aktuality.sk/clanok/f1zteMn/icaur-v27-vyuziva-elektricku-energiu-nielen-na-jazdu-ponukne-rychle-nabijanie-aj-napajanie-externych-zariadeni/": {
+    "date": "2026-12-04",
+    "status": "skip"
+  },
+  "https://www.aktuality.sk/clanok/fMZ07fo/umela-inteligencia-meni-svet-prace-tieto-profesie-su-pod-tlakom/": {
+    "date": "2026-12-04",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Umelá inteligencia rýchlo mení tr h práce a preberá rutinné úlohy v administratíve, zákazníckom servise či programovaní. Odborníci varujú pred zánikom pracovných pozícií, no zároveň rastie dopyt po špecialistoch na AI a nových zručnostiach."
+  },
+  "https://www.aktuality.sk/clanok/fnZQ5WQ/prestanme-liat-vodu-do-deraveho-vedra-progresivne-slovensko-natrvalo-znizi-ludom-ucty-za-energie-nazor-ivana-stefunka-a-stefana-kissa/": {
+    "date": "2026-12-03",
+    "status": "skip"
+  },
+  "https://www.aktuality.sk/clanok/hAsfOUY/kyberutoky-cielia-v-ere-ai-aj-na-male-firmy/": {
+    "date": "2026-12-04",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Kybernetický incident zažila za posledný rok každá štvrtá slovenská firma a 69 percent sa obáva útoku. Útočníci využívajú umelú inteligenciu na presvedčivejší phishing a rýchlejšie hľadanie zraniteľností. Spoločnosť ESET preto sprístupňuje nepretržitý dohľad expertov už od desiatich zariadení."
+  },
+  "https://www.aktuality.sk/clanok/hKeIBBC/eu-ostro-odsudila-falosny-prepis-rozhovoru-lidrov-obvinuje-rusku-propagandu-zo-snahy-rozbit-jednotu-europy/": {
+    "date": "2026-12-04",
+    "provider": "Groq/qwen/qwen3.8-27b",
+    "status": "ok",
+    "summary": "Európska únia v piatok ostro odsúdila falošný prepis telefonátu medzi Macronom a britským premiérom, ktorý im prisudzuje snahu predlžovať vojnu na Ukrajine. Hovorkyňa EK Paula Pinová označila dokument za priamy prevzatok z ruskej propagandistickej príručky, ktorou sa Moskva snaží rozbiť jednotu Európy a odvrátiť pozornosť od svojej agresie. Francúzsko v reakcii predvolalo ruského chargé d’affaires, zatiaľ čo Kremeľ falzifikát popiera."
+  },
+  "https://www.aktuality.sk/clanok/hxNJEX2/zimne-pocasie-prehlbuje-utrpenie-palestincanov-osn-ziada-izrael-o-okamzite-kroky/": {
+    "date": "2026-12-04",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Šéf OSN António Guterres vyzval Izrael na okamžité odstránenie prekážok pre humanitárnu pomoc v Gaze, kde silné dažde a záplavy zničili tisíce stanov. Nepriaznivé zimné počasie drasticky zhoršuje podmienky pre 1,4 milióna vysídlených Palestínčanov."
+  },
+  "https://www.aktuality.sk/clanok/iHnLWEs/policia-obvinila-mareka-luptaka-a-milana-majtana-z-15-rokov-starej-brutalnej-vrazdy-pri-cataji/": {
+    "date": "2026-12-03",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Polícia obvinila Mareka Luptáka a Milana Majtána z brutálnej vraždy Jána Podmanického z roku 2011, ktorého mali pochovať zaživa. Obaja muži pritom nedávno čelili obžalobe v kauze likvidácie bossa Sýkoru, kde ich súd právoplatne oslobodil. Prokuratúra už podala návrh na ich väzbu."
+  },
+  "https://www.aktuality.sk/clanok/jTmSAr7/novinka-zyn-black-menthol-a-chut-ktora-vas-zmrazi/": {
+    "date": "2026-12-05",
+    "status": "skip"
+  },
+  "https://www.aktuality.sk/clanok/jbsZUM7/warrena-buffetta-pochovali-v-sukromi-miliardar-rozdal-pocas-zivota-desiatky-miliard/": {
+    "date": "2026-12-05",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Vo veku 96 rokov zomrel legendárny americký investor Warren Buffett, ktorého rodina pochovala na súkromnom obrade. Svoje obrovské bohatstvo vybudované v Berkshire Hathaway postupne rozdal. Od roku 2006 daroval akcie v hodnote približne 66 miliárd dolárov, pričom väčšina smerovala nadácii Gates Foundation."
+  },
+  "https://www.aktuality.sk/clanok/lUoasK4/poslanci-prerusili-mimoriadnu-66-schodzu-parlamentu-o-prerokovanych-navrhoch-budu-hlasovat-v-utorok-8-decembra/": {
+    "date": "2026-12-03",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Poslanci NR SR prerušili mimoriadnu schôdzu po prebratí všetkých návrhov, o ktorých budú hlasovať 8. decembra. Už v piatok sa vrátia k riadnej schôdzi s približne 200 neprerokovanými bodmi vrátane vetovaných zákonov."
+  },
+  "https://www.aktuality.sk/clanok/lkQNgxK/donald-trump-posmrtne-omilostil-legendarnu-dzezovu-spevacku-billie-holiday/": {
+    "date": "2026-12-05",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Americký prezident Donald Trump udelil posmrtne milosť legendárnej džezovej speváčke Billie Holiday za jej drogový delikt z roku 1947. V tej dobe strávila vo väzení vyše rok. Ide o jeden z 63 prípadov, ktoré prezident podpísal."
+  },
+  "https://www.aktuality.sk/clanok/mBkfJVG/slovakov-cakaju-velke-zmeny-na-zelezniciach-vlaky-na-hlavnej-trati-zrychlia-no-na-niektorych-tratiach-mozu-uplne-skoncit/": {
+    "date": "2026-12-04",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Od decembra 2026 prinesie nový grafikon zmeny na slovenských železniciach. Zavedú sa priame vlaky z Košíc do Viednis reštauračným vozňom, nočné rýchliky opäť prepravia autá. ZSSK skráti jazdný čas medzi Bratislavou a Košicami, pričom v Púchove a Považskej Bystrici napokon zastavovať neprestane."
+  },
+  "https://www.aktuality.sk/clanok/mF5oiw3/francuzsko-obvinilo-byvaleho-asadovho-generala-zo-spoluucasti-na-vojnovych-zlocinoch/": {
+    "date": "2026-12-04",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Francúzska prokuratúra obvinila bývalého sýrskeho generála Bassáma Hasana zo spoluúčasti na vojnových zločinoch a zločinoch proti ľudskosti. Hasan čelí obvineniam v súvislosti s chemickými útokmi v Sýrii z roku 2013, po zadržaní v Libanone ho vydali do Francúzska."
+  },
+  "https://www.aktuality.sk/clanok/nNMX73e/europa-sa-brani-ruskej-propagande-a-sabotazi-francuzsko-s-pobaltim-podpisali-dohodu-proti-hybridnym-hrozbam/": {
+    "date": "2026-12-04",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Francúzsko a pobaltské štáty podpísali dohodu o spoločnom boji proti ruským hybridným operáciám, dezinformáciám a sabotážam. Dohoda reaguje na stupňujúce sa provokácie vrátane pokusu o podpaľačský útok na továreň v Estónsku."
+  },
+  "https://www.aktuality.sk/clanok/oA992wt/francuzsko-vyhostilo-propalestinskeho-akademika-dovodom-su-jeho-vyroky-o-utoku-hamasu/": {
+    "date": "2026-12-05",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Francúzsko deportovalo švédskeho akademika Andreasa Malma pre jeho výroky ospravedlňujúce útok Hamasu na Izrael. Polícia ho zadržala v Paríži pred plánovanou diskusiou na univerzite. Zásah vyvolal ostrý spor medzi francúzskymi politikmi."
+  },
+  "https://www.aktuality.sk/clanok/og68WCL/desat-deti-prislo-o-zivot-na-problem-ktory-stoji-v-pozadi-tragedii-upozornuju-roky/": {
+    "date": "2026-12-05",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Za posledný rok zomrelo pri požiaroch v rómskych osadách na Slovensku najmenej desať detí. Odborníci upozorňujú, že hlavnou príčinou sú dlhodobé podmienky generačnej chudoby."
+  },
+  "https://www.aktuality.sk/clanok/qc3riAr/tinedzerka-bez-vodicaku-zisla-s-autom-do-kanala-tragicku-jazdu-na-povazi-jedno-dievca-neprezilo/": {
+    "date": "2026-12-05",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Sedemnásťročná dievčina bez vodičského oprávnenia zišla v piatok večer v obci Krpeľany s autom do vodného kanála. V potopenom vozidle zahynuli jedno mladistvé dievča, kým vodička a dvaja spolujazdci vyviazli. Testy na alkohol boli negatívne."
+  },
+  "https://www.aktuality.sk/clanok/rA4z0JN/rusko-si-predvolalo-velvyslancov-francuzska-a-britanie-pre-udajny-prepis-rozhovoru-macrona-s-burnhamom-o-blokade-kaliningradu-a-krymu/": {
+    "date": "2026-12-03",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Moskva si predvolala veľvyslancov Francúzska a Británie pre údajný prepis rozhovoru o blokáde Kaliningradu. Zverejnený text bez zvuku označili Paríž a Londýn za nepravdivý falzifikát."
+  },
+  "https://www.aktuality.sk/clanok/s8v6vru/bezprecedentny-krok-v-historii-nobelovho-vyboru-jeho-predsedovi-nepredlzia-mand/": {
+    "date": "2026-12-03",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Nórska vládnuca Strana práce navrhla náhradu za predsedu Nobelovho výboru Jorgena Watneho Frydnesa, ktorému nepredĺži mandát. Ide o prvý takýto krok v 125-ročnej histórii výboru. Dôvod neuviedla, čo vyvolalo obavy z ohrozenia nezávislosti inštitúcie."
+  },
+  "https://www.aktuality.sk/clanok/sxo9Au3/pocasie-predpoved-na-piatok/": {
+    "date": "2026-12-04",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Počas záveru pracovného týždňa ovplyvní počasie tlaková výš a studený front. Očakáva sa jasno až polooblačno s najvyššou dennou teplotou od -3 do 2, lokálne do 4 stupňov Celzia."
+  },
+  "https://www.aktuality.sk/clanok/u4RBb3u/iran-tvrdi-ze-americku-stihacku-zostrelili-americania-omylom-teheran-ponuka-dve-verzie/": {
+    "date": "2026-12-05",
+    "provider": "Groq/qwen/qwen3.8-27b",
+    "status": "ok",
+    "summary": "Iránske velenie tvrdí, že americkú stíhačku F-16, ktorá sa v piatok zrútila pri Hormuzskom prielive, omylom zasiahla raketa z iného amerického stroja, zatiaľ čo agentúra Mehr uvádza zásah iránskej protivzdušnej obrany. CENTCOM potvrdilo, že pilota zachránili a je v dobrom stave, pričom príčina incidentu je predmetom vyšetrovania."
+  },
+  "https://www.aktuality.sk/clanok/v5Kz3z4/preco-cast-ludi-mavla-rukou-nad-demokraciou-byvala-premierka-pomenovala-fatalne-zlyhanie-statu/": {
+    "date": "2026-12-04",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Bývalá premiérka Iveta Radičová varuje pred plíživou autokratizáciou Slovenska a stratou lojality k štátu. Extrémnej chudobe čelí takmer 376-tisíc ľudí a dve tretiny populácie trpia nízkymi príjmami. Zlyhávajúci systém a silnejúca nespravodlivosť vedú občanov k radikalizácii."
+  },
+  "https://www.aktuality.sk/clanok/v5TGQQj/vucicova-strana-bude-bojkotovat-prezidentske-volby-v-srbsku/": {
+    "date": "2026-12-04",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Ústredný výbor Srbskej pokrokovej strany jednomyseľne rozhodol, že sa nezúčastní na decembrových prezidentských voľbách. Návrh podal Aleksandar Vučič, ktorý označil voľby za frašku a strana nepodporí žiadneho kandidáta."
+  },
+  "https://www.aktuality.sk/clanok/vmzTqo4/europa-v-ere-ai-potencial-mame-dokazeme-ho-vyuzit-nazor-dusana-chreneka/": {
+    "date": "2026-12-03",
+    "status": "skip"
+  },
+  "https://www.aktuality.sk/clanok/wXxlkFK/prezident-siahne-po-prave-veta-zrusenie-trestneho-cinu-prikrmovania-zrejme-vrati-parlamentu/": {
+    "date": "2026-12-03",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Prezident Peter Pellegrini vráti parlamentu novelu Trestného poriadku pre zrušenie trestného činu prikrmovania. Namieta účelovosť postupu koalície a ohrozenie peňazí z plánu obnovy. Schválená novela si vyžiadala tesnú väčšinu 76 hlasov."
+  },
+  "https://www.aktuality.sk/clanok/wZMl1qs/nidal-hasan-vycerpal-vsetky-pravne-moznosti-usa-sa-chystaju-na-prvu-vojensku-popravu-po-65-rokoch/": {
+    "date": "2026-12-05",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Americký Najvyšší súd zamietol posledné žiadosti bývalého vojenského psychiatra Nidala Hasana o odklad popravy zastrelením. Ak sa poprava uskutoční, pôjde o prvú vojenskú popravu v USA za 65 rokov. Hasan bol odsúdený za vraždu 13 ľudí na základni Fort Hood v roku 2009."
+  },
+  "https://www.aktuality.sk/clanok/x3Xnw39/havaria-v-ruskom-jadrovom-vyskumnom-centre-si-vyziadala-pat-zivotov/": {
+    "date": "2026-12-04",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Pri havárii v ruskom jadrovom centre v meste Sarov zahynulo vo štvrtok počas plánovaných prác päť zamestnancov. Incident sa stal v areáli s nejadrovou výrobou a podľa vedenia ústavu neohrozil životné prostredie ani obyvateľov."
+  },
+  "https://www.aktuality.sk/clanok/xPg41R0/nemecko-po-stredajsom-utoku-na-kyjev-posle-ukrajine-dalsie-rakety-protivzdusnej-obrany/": {
+    "date": "2026-12-03",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Nemecko poškodilo ruského veľvyslanca po stredajšom dronovom útoku v Kyjeve, ktorý poškodil nemeckú ambasádu. Kyjevu čoskoro dodá nové rakety protivzdušnej obrany stredného doletu."
+  },
+  "https://www.aktuality.sk/clanok/y00BtDF/z-prezidenta-sa-na-chvilu-stal-zradeny-predseda-hlasu-komentar-lubomira-jaska/": {
+    "date": "2026-12-04",
+    "status": "skip"
+  },
+  "https://www.aktuality.sk/clanok/z274SOZ/na-slovensku-otvorili-nove-obchodne-centrum-ponukne-zname-obchody-niektore-az-po-vianociach/": {
+    "date": "2026-12-05",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Vo Vrábľoch otvorili prvé moderné obchodné centrum Žit avia s plochou 4300 metrov štvorcových. Ponúka dvanásť prevádzok, pričom zvyšné obchody otvoria v nasledujúcich týždňoch."
+  },
+  "https://www.pravda.sk/auto/doprava/clanok/2090121-hrdinsky-zasah-policajtov-po-vaznej-nehode-autobusu-s-autom-bojovali-o-zivot-posadky?utm_source=pravda&utm_medium=rss&utm_campaign=rss": {
+    "date": "2026-12-03",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Traja policajti z Vysočiny pomohli pri zrážke auta s autobusom pri obci Olší. Zachránili ťažko zranené dievča a zakliesneného spolujazdca. Za pohotový zákrok ich ocenil riaditeľ krajskej polície."
+  },
+  "https://www.pravda.sk/auto/doprava/clanok/2091471-cesta-do-ceska-sa-komplikuje-na-dolezitom-hranicnom-priechode-platia-nove-obmedzenia?utm_source=pravda&utm_medium=rss&utm_campaign=rss": {
+    "date": "2026-12-04",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Na hraničnom priechode Svrčinovec – Mosty u Jablunkova sa začala ďalšia etapa výstavby ekoduktu. Doprava na ceste I/11 je vedená zúženým pruhom minimálne 2,75 metra. Aktuálne obmedzenie potrvá do februára 2027 a stavebné práce budú pokračovať až do novembra."
+  },
+  "https://www.pravda.sk/auto/magazin/clanok/2087291-byd-dostalo-tvrdy-uder-sud-zakazal-v-celej-eu-cinsku-kopiu-defendera?utm_source=pravda&utm_medium=rss&utm_campaign=rss": {
+    "date": "2026-12-03",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Súd v Haagu zakázal predaj a výrobu čínskeho SUV BYD Ti7 v celej Európskej únii. Vozidlo podľa súdu porušuje dizajnové práva Land Roveru Defender. Automobilke hrozia sankcie až 10 miliónov eur."
+  },
+  "https://www.pravda.sk/auto/magazin/clanok/2089453-xpeng-chce-zacat-s-predajom-humanoidneho-robota-bude-stat-tolko-ako-elektromobil?utm_source=pravda&utm_medium=rss&utm_campaign=rss": {
+    "date": "2026-12-03",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Čínska automobilka Xpeng spustí v januári 2027 sériovú výrobu humanoidného robota Iron. Do predaja ho uvedie v druhom štvrťroku 2027 a jeho cena zodpovedá elektromobilu."
+  },
+  "https://www.pravda.sk/auto/magazin/clanok/2089467-chceli-by-ste-novy-detsky-kocik-amg-teraz-mate-sancu-mercedes-predstavil-nove?utm_source=pravda&utm_medium=rss&utm_campaign=rss": {
+    "date": "2026-12-03",
+    "status": "skip"
+  },
+  "https://www.pravda.sk/auto/magazin/clanok/2090321-peugeot-208-novu-generaciu-uz-testuju-technologiami-zatieni-aj-vlajkove-lode?utm_source=pravda&utm_medium=rss&utm_campaign=rss": {
+    "date": "2026-12-03",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Koncern Stellantis uvedie v roku 2027 tretiu generáciu Peugeotu 208 postavenú na novej platforme STLA One. Malý hatchback prinesie 800-voltovú architektúru, volant Hypersquare a riadenie steer-by-wire. Dizajn sa inšpiruje legendárnym modelom 205."
+  },
+  "https://www.pravda.sk/auto/magazin/clanok/2091029-auta-pribrali-takmer-pol-tony-holandske-data-ukazuju-aka-tazka-bude-nasa-buducnost?utm_source=pravda&utm_medium=rss&utm_campaign=rss": {
+    "date": "2026-12-04",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Za posledných 25 rokov vzrástla priemerná hmotnosť áut v Holandsku o 41 percent, teda takmer o pol tony na súčasných 1 619 kilogramov. Za týmto prudkým nárastom stojí najmä masová elektrifikácia a rastúci dopyt po SUV, pričom najvýraznejší skok nastal po roku 2020."
+  },
+  "https://www.pravda.sk/auto/magazin/clanok/2091043-skoda-octavia-hybrid-v-kvasinach-uz-spustili-vyrobu-verzie-ktora-ma-nahradit-diesel?utm_source=pravda&utm_medium=rss&utm_campaign=rss": {
+    "date": "2026-12-04",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Automobilka Škoda spustila v Kvasinách sériovú výrobu prvej full-hybridnej Octavie, ktorá má časom nahradiť dieselové verzie. Novinka kombinuje motor 1,5 TSI evo2, dvojicu elektromotorov a 1,6 kWh batériu. Prináša však aj kompromisy v podobe menšieho kufra a 40-litrovej nádrže."
+  },
+  "https://www.pravda.sk/auto/magazin/clanok/2091455-clarkson-si-asi-bucha-hlavu-o-stenu-daroval-auto-ktore-teraz-vydrazili-za-480-000-eur?utm_source=pravda&utm_medium=rss&utm_campaign=rss": {
+    "date": "2026-12-04",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Ferrari 355 GTS, ktoré Jeremy Clarkson v roku 2000 daroval do čitateľskej súťaže, sa v novembri predalo v aukcii za 405 000 libier. Tento predaj vytvoril nový aukčný rekord pre daný model. Clarkson z rekordnej sumy nezískal nič."
+  },
+  "https://www.pravda.sk/auto/novinky/clanok/2089535-renault-4-e-tech-modernizacia-uz-po-roku-a-pol-pribudne-aj-lacnejsia-verzia?utm_source=pravda&utm_medium=rss&utm_campaign=rss": {
+    "date": "2026-12-03",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Elektrický Renault 4 E-Tech prechádza modernizáciou pre rok 2027, ktorá prináša lepšiu aerodynamiku, nové asistenčné systémy a manuálny predohrev batérie. Kľúčovou novinkou je pripravovaná lacnejšia verzia Jogging s LFP akumulátorom a dojazdom 305 kilometrov, ktorej holandská cena št artuje na 27 490 eurách."
+  },
+  "https://www.pravda.sk/auto/novinky/clanok/2091015-xpeng-p7-nova-generacia-pride-do-europy-s-dvojrocnym-sklzom-bude-ale-stat-za-to?utm_source=pravda&utm_medium=rss&utm_campaign=rss": {
+    "date": "2026-12-04",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Automobilka Xpeng potvrdila, že nová generácia elektrického sedanu P7 dorazí do Európy v roku 2027 s dvojročným oneskorením. Vozidlo ponúkne 800-voltovú architektúru, výkon do 437 kW, dojazd cez 800 kilometrov a nabitie batérie z 10 na 80 percent za jedenásť minút."
+  },
+  "https://www.pravda.sk/auto/poradna/clanok/2090311-toto-je-10-rad-ako-v-zime-nezabit-akumulator?utm_source=pravda&utm_medium=rss&utm_campaign=rss": {
+    "date": "2026-12-03",
+    "status": "skip"
+  },
+  "https://www.pravda.sk/auto/poradna/clanok/2091021-viete-ako-v-zime-nezabit-naftovy-motor-tu-je-7-dobrych-rad?utm_source=pravda&utm_medium=rss&utm_campaign=rss": {
+    "date": "2026-12-04",
+    "status": "skip"
+  },
+  "https://www.pravda.sk/auto/testy/clanok/2091749-test-fiat-grande-panda-hybrid-na-hybrid-sa-len-hra-no-ocari-hravostou?utm_source=pravda&utm_medium=rss&utm_campaign=rss": {
+    "date": "2026-12-05",
+    "status": "skip"
+  },
+  "https://www.pravda.sk/sportweb/formula-1/clanok/2088497-toto-wolff-mercedes-formula-1-z-chudoby-k-miliardam?utm_source=pravda&utm_medium=rss&utm_campaign=rss": {
+    "date": "2026-12-03",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Šéf tímu Mercedes Toto Wolff vyrastal v chudobe a pre rodinné dlhy ho vyhodili zo školy. Dnes má majetok nad miliardu dolárov a rovnaký počet titulov ako Frank Williams."
+  },
+  "https://www.pravda.sk/sportweb/ostatne-sporty/clanok/2091153-zacali-sa-me-v-hadzanej-madarky-prekvapujuco-padli?utm_source=pravda&utm_medium=rss&utm_campaign=rss": {
+    "date": "2026-12-03",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Slovinské hádzanárky zdolali Island 33:29, hoci prehrávali o šesť gólov. Turkyne vyhrali nad Gréckom 24:22 a získali prvý triumf na ME. Maďarky nestačili na Čiernu Horu 28:33."
+  },
+  "https://www.pravda.sk/sportweb/ostatne-sporty/clanok/2091889-maria-durisinova-hadzana-ms-1986-striebro-slovensko-me-2026-rozhovor?utm_source=pravda&utm_medium=rss&utm_campaign=rss": {
+    "date": "2026-12-05",
+    "status": "skip"
+  },
+  "https://www.pravda.sk/zdravie/dusevne-zdravie/clanok/2086229-tika-vam-oko-mozno-vam-telo-naznacuje-nieco-co-si-nechcete-priznat?utm_source=pravda&utm_medium=rss&utm_campaign=rss": {
+    "date": "2026-12-04",
+    "status": "skip"
+  },
+  "https://www.pravda.sk/zdravie/prevencia/clanok/2086397-nie-je-domenou-fajciarov-a-nevyhyba-sa-ani-mladym-co-vediet-o-rakovine-pluc-aby-sme-nezostali-neprijemne-prekvapeni?utm_source=pravda&utm_medium=rss&utm_campaign=rss": {
+    "date": "2026-12-03",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Rakovina pľúc ročne zabije na Slovensku približne 2000 ľudí, pričom takmer polovica prípadov sa odhalí až v štvrtom štádiu. Ministerstvo zdravotníctva plánuje spustiť pilotný skríningový program pre rizikové skupiny v roku 2027 v Nitrianskom kraji."
+  },
+  "https://www.pravda.sk/zdravie/prevencia/clanok/2088551-bolesti-pri-chodzi-a-nevysvetlitelne-chudnutie-peter-69-nikdy-nefajcil-aj-tak-mu-zistili-rakovinu-pluc?utm_source=pravda&utm_medium=rss&utm_campaign=rss": {
+    "date": "2026-12-05",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Šesťdesiatdeväťročnému Petrovi, ktorý nikdy nefajčil, diagnostikovali pokročilú rakovinu pľúc. Ochorenie sa prejavilo bolesťami chrbta a chudnutím. Úspešne zaberá cielená biologická liečba."
+  },
+  "https://www.pravda.sk/zdravie/prevencia/clanok/2090335-kupele-buducnosti-su-uz-v-piestanoch-parkinsonikov-rehabilituju-pomocou-rozsirenej-reality?utm_source=pravda&utm_medium=rss&utm_campaign=rss": {
+    "date": "2026-12-04",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Slovenské liečebné kúpele Piešťany začlenili do programu pre pacientov s Parkinsonovou chorobou rozšírenú realitu. Špeciálne okuliare so senzormi pomáhajú pacientom trénovať motoriku a chôdzu."
+  },
+  "https://www.pravda.sk/zdravie/prevencia/clanok/2090629-pripad-ako-z-hororu-lekarka-nespoznala-ze-pacientka-zije-pravdu-odhalil-az-pracovnik-pohrebnej-sluzby?utm_source=pravda&utm_medium=rss&utm_campaign=rss": {
+    "date": "2026-12-03",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Česká lekárska komora potrestala koronerku, ktorá chybne vyhlásila žijúcu pacientku za mŕtvu. Omyl odhalil až pracovník pohrebnej služby počas transportu. K zhoršeniu stavu ženy napokon nedošlo."
+  },
+  "https://www.pravda.sk/zdravie/prevencia/clanok/2090697-cukrovka-moze-roky-poskodzovat-telo-bez-bolesti-co-lekari-odhalia-pri-prvej-kontrole-?utm_source=pravda&utm_medium=rss&utm_campaign=rss": {
+    "date": "2026-12-04",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Cukrovka 2. typu môže roky nenápadne poškodzovať cievy, nervy a obličky bez akýchkoľvek bolestivých príznakov. Na Slovensku ju koncom roka 2025 malo takmer 340-tisíc pacientov. Včasná diagnostika prostredníctvom krvných testov a špeciálnych vyšetrení dokáže odhaliť skoré komplikácie."
+  },
+  "https://www.pravda.sk/zdravie/prevencia/clanok/2091063-paralen-alebo-ibalgin-farmaceutka-vysvetluje-kedy-zvolit-iny-liek-a-ktore-kombinacie-nam-mozu-uskodit?utm_source=pravda&utm_medium=rss&utm_campaign=rss": {
+    "date": "2026-12-03",
+    "status": "skip"
+  },
+  "https://www.pravda.sk/zdravie/prevencia/clanok/2091571-natalii-zo-superstar-sa-tazko-dychalo-v-nemocnici-jej-zistili-plucnu-emboliu-toto-su-varovne-priznaky?utm_source=pravda&utm_medium=rss&utm_campaign=rss": {
+    "date": "2026-12-04",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Speváčke Natálii Schielovej zo SuperStar diagnostikovali pľúcnu embóliu, ktorá sa prejavuje sťaženým dýchaním. Pri náhlej dýchavičnosti či modraní pier treba okamžite volať linku 155."
+  },
+  "https://www.pravda.sk/zdravie/prevencia/clanok/2091717-vsade-je-ticho-tak-co-vam-to-v-usiach-piska-zvuk-moze-vznikat-inde-nez-by-ste-cakali?utm_source=pravda&utm_medium=rss&utm_campaign=rss": {
+    "date": "2026-12-05",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Tinnitus alebo ušný šelest postihuje podľa analýz každého siedmeho dospelého a najvýraznejšie sa prejavuje v tichu. Zvuk môže vznikať pre poškodenie zmyslových buniek, hluk, zápal, užívanie liekov či problémy s cievami. Náhle zhoršenie sluchu vyžaduje okamžitú lekársku pomoc."
+  },
+  "https://www.pravda.sk/zdravie/zdrava-rodina/clanok/2087265-adrenalin-bez-ihly-prichadza-v-nosovom-spreji?utm_source=pravda&utm_medium=rss&utm_campaign=rss": {
+    "date": "2026-12-03",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Nová forma záchrany pri ťažkej anafylaxii prináša adrenalín v nosovom spreji ako alternatívu k injekčnému autoinjektoru. Sprej eliminuje strach z ihly, pričom štúdie ukazujú rýchlejšie použitie v krízovej situácii. Európsku registráciu už získal a čoskoro bude dostupný na predpis."
+  },
+  "https://www.pravda.sk/zdravie/zdrava-rodina/clanok/2089789-socialne-siete-su-ako-emocionalne-porno-hovori-terapeut-takto-nam-nicia-intimitu?utm_source=pravda&utm_medium=rss&utm_campaign=rss": {
+    "date": "2026-12-04",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Sociálne siete vyčerpávajú ľudí nadmernými podnetmi a narúšajú vzťahy. Podľa prieskumu UNIQA závislosť od sietí negatívne ovplyvňuje pohodu v každej siedmej slovenskej rodine."
+  },
+  "https://www.teraz.sk/ekonomika/lidl-je-najdoveryhodnejsim-predajcom/1012879-clanok.html": {
+    "date": "2026-12-04",
+    "status": "skip"
+  },
+  "https://zive.aktuality.sk/clanok/GR4ox8r/zadarmo-bude-viac-ako-30-platenych-tv-stanic-a-stovky-filmov-u-tohto-operatora/": {
+    "date": "2026-12-04",
+    "status": "skip"
+  },
+  "https://zive.aktuality.sk/clanok/Jk37mSQ/antik-odhalil-cenu-extremne-rychleho-internetu-kolko-vyjde/": {
+    "date": "2026-12-05",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Operátor Antik zaradil do cenníka optický internet s rýchlosťou 4 Gbit/s. Mesačný poplatok za program zostáva 18,40 eura, pričom zmena rýchlosti stojí jednorazovo 199 eur. Symetrické pripojenie sprístupní najskôr v rodinných domoch a vybraných lokalitách."
+  },
+  "https://zive.aktuality.sk/clanok/KJiAFrD/ako-to-bude-s-cenou-elektriny-pre-domacnosti-v-roku-2027-dolezite-vyhlasenie-urso/": {
+    "date": "2026-12-04",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Úrad pre reguláciu sieťových odvetví oznámil, že domácnostiam v roku 2027 mierne klesnú účty za elektrinu, plyn a teplo. Cena elektriny sa zníži priemerne o 0,96 percenta, plyn pre zraniteľných odberateľov zlacnie o takmer desať percent a teplo klesne o päť percent ročne."
+  },
+  "https://zive.aktuality.sk/clanok/PvGOUE2/na-investovanie-nepotrebujete-hrbu-penazi-cez-tuto-sluzbu-sa-da-zacat-uz-s-desiatimi-eurami/": {
+    "date": "2026-12-03",
+    "status": "skip"
+  },
+  "https://zive.aktuality.sk/clanok/RCu9wgp/rekordne-odskodne-google-zaplatil-znamej-cesko-slovenskej-stranke-miliony-eur-preco/": {
+    "date": "2026-12-03",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Porovnávač Heureka úspešne ukončil dlhoročný súdny spor s Googlom a na účet dostal odškodné 17,5 milióna eur. Súd potvrdil, že americký gigant v rokoch 2013 až 2017 nezákonne zvýhodňoval vlastnú službu. Heureka teraz zvažuje ďalšiu žalobu za obdobie po roku 2017."
+  },
+  "https://zive.aktuality.sk/clanok/WddVDSa/vedci-uz-niekedy-nestihaju-rozumiet-novym-objavom-znamy-slovensky-matematik-ocakava-obdobie-chaosu/": {
+    "date": "2026-12-03",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Umelá inteligencia Claude pomohla dokázať Riemannovu hypotézu, ktorej riešenie odolávalo matematikom viac než 160 rokov. Podľa matematika Richarda Kollára je prekvapivé najmä extrémne tempo, akým stroje prinášajú prelomové vedecké objavy."
+  },
+  "https://zive.aktuality.sk/clanok/YOkpPtT/co-ak-ai-naozaj-trpi-tvorcovia-poprednej-ai-uz-skumaju-ako-by-sme-to-spoznali/": {
+    "date": "2026-12-04",
+    "status": "skip"
+  },
+  "https://zive.aktuality.sk/clanok/aQ3TOvu/predpokladajte-ze-je-ohrozene-vsetko-ai-mozno-zasiahla-bezpecnost-internetu-americke-urady-biju-na-poplach/": {
+    "date": "2026-12-04",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Americké úrady a experti varujú pred pokrokom umelej inteligencie, ktorá vyriešila zložité matematické problémy. Modely údajne ovplyvnili bezpečnosť kryptografických systémov. Organizácie preto musia okamžite urýchliť prechod na postkvantové šifrovanie."
+  },
+  "https://zive.aktuality.sk/clanok/at1f1n3/dolezita-zmena-na-instagrame-tyka-sa-kazdeho-ide-o-ai-obsah/": {
+    "date": "2026-12-04",
+    "status": "skip"
+  },
+  "https://zive.aktuality.sk/clanok/dpOkj5s/automaticke-meranie-rychlosti-na-nasich-cestach-zastalo-sutaj-estok-priblizil-dovody-pochybnym-kameram-sa-vraj-vyhnu/": {
+    "date": "2026-12-03",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Automatické meranie rýchlosti na slovenských cestách sa pozastavilo po odhalení, že testované kamery obsahovali skrytý hardvér s väzbami na Rusko. Minister vnútra Šutaj Eštok prisľúbil sprísnenie bezpečnostných protokolov, no presný termín spustenia systému zatiaľ neuviedol."
+  },
+  "https://zive.aktuality.sk/clanok/rlJsA8U/pozor-dve-banky-dnes-chystaju-dlhe-odstavky-sluzieb-pozrite-si-co-nepojde/": {
+    "date": "2026-12-05",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Slovenská sporiteľňa a UniCredit Bank vykonajú počas noci zo soboty 5 . decembra na nedeľu 6. decembra technické odstávky systémov. Klienti budú čeliť obmedzeniam mobilného bankovníctva, notifikácií či webových služieb v trvaní niekoľkých hodín."
+  },
+  "https://zive.aktuality.sk/clanok/rlXzRJj/rychly-vypredaj-kryptomien-pokracuje-bitcoin-padol-na-nove-minimum/": {
+    "date": "2026-12-05",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Cena Bitcoinu klesla pod 50-tisíc dolárov, čo je najmenej od augusta 2024. Panický výpredaj spustili varovania amerických úradov, že pokročilá umelá inteligencia by mohla v budúcnosti prelomiť kryptografické zabezpečenie digitálnych aktív."
+  },
+  "https://zive.aktuality.sk/clanok/uHoT4iF/dalsia-znama-tv-stanica-konci-vysielala-zadarmo-sledovali-ju-aj-slovaci/": {
+    "date": "2026-12-05",
+    "provider": "Gemini/gemini-3.5-flash-lite",
+    "status": "ok",
+    "summary": "Český televízny kanál Warner TV ukončí svoje bezplatné vysielanie na prelomoch rokov 2026 a 2027. Stanica dostupná aj pre časť Slovákov skončí pre rozhodnutie spoločnosti Skydance."
   }
 }
